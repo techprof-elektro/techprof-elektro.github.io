@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leiterquerschnitt nach VDE 0298 – Strombelastbarkeit, Minderungsfaktoren, Rechenbeispiel | Lektion 16</title>
+<meta name="description" content="Lektion 16: Leiterquerschnitt nach DIN VDE 0298-4 – Strombelastbarkeit für 1,5 / 2,5 / 4 mm², Minderungsfaktoren für Temperatur, Häufung und Verlegeart, mit Rechenbeispiel (B16, Verlegeart B2, Faktor 0,7) und der Auflösung der Freitags-Challenge aus Lektion 15.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/leiterquerschnitt.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/leiterquerschnitt.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/leiterquerschnitt.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/leiterquerschnitt.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Leiterquerschnitt nach VDE 0298 – Lektion 16</h1>
+<p class="sub">1,5 mm² trägt 19,5 Ampere — auf dem Papier. Warum die Tabelle allein nicht reicht, und wann aus 1,5 mm² plötzlich 2,5 mm² werden muss.</p>
+
+<h2>Warum der Querschnitt entscheidet</h2>
+<p>Jeder Strom wärmt die Leitung: Die Verlustleistung wächst mit dem Quadrat des Stroms (P = I² · R). Eine zu dünne Leitung wird im Dauerbetrieb heiß — die PVC-Isolierung altert und kann im schlimmsten Fall brennen. Eine zu dicke kostet nur Geld und Platz. Der richtige Querschnitt ist eine Rechnung in drei Schritten: Wie viel Strom fließt? Wie ist die Leitung verlegt? Wie warm ist die Umgebung? Die Antwort: <b>DIN VDE 0298-4</b>.</p>
+
+<h2>Die Tabelle: was 1,5 / 2,5 / 4 mm² tragen</h2>
+<p>Die Tabelle gilt für Kupferleitungen mit PVC-Isolierung (70 °C Leitertemperatur), zwei belastete Adern, bei 30 °C Umgebungstemperatur. Die Werte sind die Strombelastbarkeit I_z — der höchste Dauerstrom ohne Überhitzung:</p>
+<table>
+<tr><th>Querschnitt</th><th>Verlegeart C (auf der Wand)</th><th>Verlegeart B2 (im Rohr in der Wand)</th></tr>
+<tr><td>1,5 mm²</td><td>19,5 A</td><td>17,5 A</td></tr>
+<tr><td>2,5 mm²</td><td>27 A</td><td>24 A</td></tr>
+<tr><td>4 mm²</td><td>36 A</td><td>32 A</td></tr>
+</table>
+<p>Schon hier sieht man: Die Verlegeart ändert alles — frei auf der Wand (C) kühlt die Luft, im Rohr (B2) staut sich die Wärme. Der Tabellenwert ist eine Obergrenze; in der Praxis entscheiden die Minderungsfaktoren.</p>
+
+<h2>Warum der Tabellenwert schrumpft: die Minderungsfaktoren</h2>
+<p>Die Tabelle gilt bei 30 °C, einzeln verlegt. Drei Einflüsse mindern die Belastbarkeit — alle zusammen multipliziert:</p>
+<ul>
+<li><b>Umgebungstemperatur:</b> Auf einem heißen Dachboden sind es schnell 40 °C und mehr — je wärmer die Umgebung, desto weniger Wärme kann die Leitung abgeben.</li>
+<li><b>Häufung:</b> Mehrere Stromkreise nebeneinander wärmen sich gegenseitig: Drei gebündelte Stromkreise bekommen den Faktor <b>0,7</b> — nur noch 70 % des Tabellenwerts.</li>
+<li><b>Verlegeart:</b> Im Rohr, im Kanal, in der Dämmung oder frei auf der Wand — je schlechter die Wärme weg kann, desto kleiner der Wert.</li>
+</ul>
+<p>Korrigiert: I_z,korrigiert = I_z,Tabelle × f_Temperatur × f_Häufung. Erst dieser Wert wird mit Betriebsstrom und Leitungsschutzschalter verglichen: I_b ≤ I_n ≤ I_z. Wer die Faktoren vergisst, vergleicht den Schalter mit dem falschen Wert.</p>
+
+<h2>Rechenbeispiel: B16, drei Stromkreise im Rohr</h2>
+<p>Stromkreis mit 16 A Last, B16, Verlegeart B2, 30 °C. Drei Stromkreise laufen gebündelt — Faktor 0,7. Reicht 1,5 mm²?</p>
+<div class="formel">1,5 mm², B2: I_z = 17,5 A → 17,5 A × 0,7 = 12,25 A &lt; 16 A — reicht NICHT</div>
+<p>Auf den ersten Blick sieht es gut aus: 17,5 A Tabellenwert gegen 16 A Last. Aber nach der Häufung bleiben nur 12,25 A — weniger als die 16 A, die fließen. Der B16 würde die Leitung nicht schützen. Also eine Stufe größer:</p>
+<div class="formel">2,5 mm², B2: I_z = 24 A → 24 A × 0,7 = 16,8 A ≥ 16 A — passt</div>
+<p>Mit 2,5 mm² bleiben 16,8 A — mehr als die 16 A Last. Die Regel gilt immer: <b>Erst mindern, dann vergleichen.</b> Dazu der Mindestquerschnitt: Für feste Kupferleitungen in Leistungs- und Beleuchtungsstromkreisen sind 1,5 mm² die Untergrenze nach DIN VDE 0100-520 — dünner nie, egal wie klein der Strom ist. Bei langen Leitungen prüft man zusätzlich den Spannungsfall (maximal 3 %): Manchmal bestimmt er den Querschnitt, nicht die Erwärmung.</p>
+
+<h2>Die Auflösung der Freitags-Challenge aus Lektion 15</h2>
+<p>Die Gartenleuchten-Leitung aus der letzten Lektion — NYM-J direkt in der Erde, drei Jahre ohne Ausfall: <b>FALSCH.</b> Nach DIN VDE 0250-204 darf NYM-J nicht im Erdreich verlegt werden — drei Jahre ohne Ausfall ändern nichts, denn Feuchtigkeit greift den Mantel über Jahre an. Richtig wäre <b>NYY-J</b> nach HD 603 / DIN VDE 0276-603: direkt in der Erde, mindestens <b>0,6 Meter tief</b>, mit Warnband. Merkt euch: „Funktioniert“ ist kein Normnachweis.</p>
+
+<h2>Normen im Überblick</h2>
+<ul>
+<li><b>DIN VDE 0298-4:</b> Strombelastbarkeit von Kabeln und Leitungen — die Tabelle, aus der alle Werte oben stammen.</li>
+<li><b>DIN VDE 0100-520:</b> Auswahl und Errichtung von Kabel- und Leitungsanlagen — Mindestquerschnitt 1,5 mm² Kupfer, Spannungsfall maximal 3 %.</li>
+<li><b>DIN VDE 0100-410:</b> Schutz gegen elektrischen Schlag — warum Überlastschutz und richtige Querschnitte Leben schützen.</li>
+</ul>
+
+<div class="tip"><b>Merksatz:</b> Querschnitt = Strom + Verlegeart + Umgebung. Erst die Faktoren anwenden, dann vergleichen — nie unter 1,5 mm² Kupfer.</div>
+
+<h2>Übungsaufgabe</h2>
+<p>B16-Stromkreis, Verlegeart C, 30 °C, einzeln verlegt: Reicht 1,5 mm²? Und was ändert sich, wenn drei solcher Stromkreise gebündelt im Rohr laufen? Schreibt eure Rechnung in die Kommentare unter dem Video.</p>
+
+<div class="faq">
+<h2>Häufige Fragen</h2>
+<h3>Reicht 1,5 mm² für jede Steckdose?</h3>
+<p>Nein: Ein einzelner Steckdosenkreis mit B16 in Verlegeart C bei 30 °C ist mit 1,5 mm² in Ordnung (19,5 A) — derselbe Kreis gebündelt im Rohr mit zwei weiteren braucht 2,5 mm², wie das Rechenbeispiel zeigt.</p>
+<h3>Warum muss man auch den Spannungsfall prüfen?</h3>
+<p>Weil eine Leitung auch dann zu dünn sein kann, wenn sie thermisch noch reicht: Bei langen Leitungen kommt am Verbraucher zu wenig Spannung an. Darum gilt die 3-%-Grenze nach DIN VDE 0100-520 — bei langen Wegen bestimmt der Spannungsfall den Querschnitt.</p>
+</div>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/2912270695840437">tech prof électrique</a> · <a href="https://youtu.be/CC1_g9iVMCg">tech prof</a></p>
+
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div></article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
