@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spannungsfall berechnen – die 3-%-Regel, Formel und Rechenbeispiele | Lektion 17</title>
+<meta name="description" content="Lektion 17: Spannungsfall berechnen – die Formeln für einphasigen Wechselstrom und Drehstrom, die 3-%-Regel nach DIN 18015-1 und DIN VDE 0100-520, mit zwei Rechenbeispielen (25 m, 16 A, 1,5 mm² und 30 m Drehstrom, 2,5 mm²).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/spannungsfall.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/spannungsfall.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/spannungsfall.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/spannungsfall.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Spannungsfall berechnen – die 3-%-Regel | Lektion 17</h1>
+<p class="sub">230 Volt am Zähler, nur 218 Volt an der Steckdose: 12 Volt gehen in der Leitung verloren. Warum Spannung auf dem Weg schwindet, wie man den Verlust berechnet — und wann die Leitung zu dünn ist.</p>
+
+<h2>Warum Spannung auf dem Weg verloren geht</h2>
+<p>Jede Leitung ist ein Widerstand. Fließt Strom durch den Leiter, fällt ein Teil der Spannung über dem Leitungswiderstand ab — das ist der Spannungsfall ΔU, nach dem Ohmschen Gesetz ΔU = I · R. Der Widerstand wächst mit der Länge und schrumpft mit dem Querschnitt: Eine lange, dünne Leitung verliert mehr Spannung als eine kurze, dicke. Die verlorene Energie wird zu Wärme — Lampen leuchten dunkler, Motoren starten schlechter, die Leitung wird warm. Der Spannungsfall ist eine zweite Dimensionierung neben der Strombelastbarkeit aus Lektion 16: Eine Leitung kann thermisch noch reichen und trotzdem zu dünn sein.</p>
+
+<h2>Die Formeln: einphasig und Drehstrom</h2>
+<p>Der spezifische Widerstand von Kupfer beträgt ρ = 0,0178 Ω·mm²/m bei 20 °C. Damit lauten die Näherungsformeln nach DIN VDE 0100-520, Anhang G:</p>
+<div class="formel">Einphasig (230 V): ΔU = 2 · l · I · ρ / A</div>
+<p>Der Faktor 2 steht für Hin- und Rückleiter: Der Strom fließt über den Außenleiter zum Verbraucher und über den Neutralleiter zurück — beide Leiter haben Widerstand, also zählt die doppelte Länge. Bei Drehstrom heben sich die Ströme im Neutralleiter bei symmetrischer Belastung auf, und die verkettete Spannung von 400 V zählt:</p>
+<div class="formel">Drehstrom (400 V): ΔU = √3 · l · I · ρ · cos φ / A</div>
+<p>Dabei ist l die einfache Leitungslänge in Metern, I der Strom in Ampere, A der Querschnitt in mm², cos φ der Leistungsfaktor und √3 = 1,732. Der induktive Anteil ist bei Installationsleitungen meist vernachlässigbar. Häufigster Fehler in der Praxis: Bei Drehstrom mit 230 V statt 400 V zu rechnen — dann stimmt der Prozentwert nicht mehr.</p>
+
+<h2>Die 3-%-Regel: wie viel darf verloren gehen?</h2>
+<p>Die Grenze steht in zwei Normen. DIN 18015-1 fordert für Wohngebäude: Zwischen Zählerplatz und Verbrauchsmitteln — Steckdosen, Leuchten, Geräteanschlussklemmen — höchstens 3 %. DIN VDE 0100-520, Abschnitt 525, ergänzt: höchstens 3 % für Beleuchtung und 5 % für andere Verbraucher. Wer die 3 % einhält, ist in jedem Fall auf der sicheren Seite:</p>
+<table>
+<tr><th>Netzspannung</th><th>3 % erlaubt</th><th>Am Verbraucher mindestens</th></tr>
+<tr><td>230 V (einphasig)</td><td>6,9 V</td><td>223,1 V</td></tr>
+<tr><td>400 V (Drehstrom)</td><td>12 V</td><td>388 V</td></tr>
+</table>
+<p>12 V Verlust an 230 V sind 5,2 % — deutlich über der Grenze von 6,9 V. Eine solche Leitung muss dicker werden, kürzer verlaufen oder aufgeteilt werden.</p>
+
+<h2>Rechenbeispiel 1: 25 Meter, 16 Ampere, 1,5 mm²</h2>
+<p>Ein Steckdosenkreis mit 25 m NYM-J 3×1,5 mm², Last 16 A, einphasig. Die Rechnung:</p>
+<div class="formel">ΔU = 2 · 25 · 16 · 0,0178 / 1,5 = 9,5 V — das sind 4,1 % von 230 V: zu viel!</div>
+<p>Zwischenschritt: 2 · 25 · 16 · 0,0178 = 14,24; geteilt durch 1,5 ergibt 9,49 V. Die Grenze liegt bei 6,9 V — 9,5 V sind klar darüber. Mit 2,5 mm² sieht es anders aus:</p>
+<div class="formel">ΔU = 2 · 25 · 16 · 0,0178 / 2,5 = 5,7 V — das sind 2,5 % von 230 V: in Ordnung.</div>
+<p>Ein halber Millimeter mehr — und dieselbe Leitung ist normgerecht. Hier bestimmt der Spannungsfall den Querschnitt, nicht die Erwärmung.</p>
+
+<h2>Rechenbeispiel 2: Drehstrom, 30 Meter, 2,5 mm²</h2>
+<p>Ein Drehstromkreis mit 30 m Leitung, 16 A, 2,5 mm², cos φ = 1. Die Rechnung mit der Drehstromformel:</p>
+<div class="formel">ΔU = √3 · 30 · 16 · 0,0178 / 2,5 = 5,9 V — das sind 1,5 % von 400 V: in Ordnung.</div>
+<p>Zwischenschritt: 1,732 · 30 · 16 · 0,0178 = 14,80; geteilt durch 2,5 ergibt 5,92 V. Bezogen auf 400 V sind das nur 1,5 % — viel Luft bis zur Grenze von 12 V. Merkt euch: Bei Drehstrom zählt die verkettete Spannung von 400 V, nicht 230 V.</p>
+
+<h2>Folgen und Lösungen</h2>
+<p>Zu viel Spannungsfall zeigt sich im Alltag: Lampen leuchten dunkler, Motoren starten schlecht oder gar nicht — und die Leitung wird warm, weil die verlorene Leistung als Wärme frei wird. Energie, die der Kunde bezahlt, aber nicht nutzt. Drei Wege führen aus dem Problem: größeren Querschnitt wählen, den Weg kürzen oder den Stromkreis aufteilen, damit weniger Strom pro Leitung fließt. Entscheidend ist der Zeitpunkt: Der Spannungsfall wird geprüft, BEVOR die Leitung liegt. Nachträglich tauschen kostet Zeit, Geld und oft neue Schlitze in der Wand.</p>
+
+<h2>Normen im Überblick</h2>
+<ul>
+<li><b>DIN 18015-1:</b> Spannungsfall zwischen Zählerplatz und Verbrauchsmitteln höchstens 3 % — die Regel für Wohngebäude.</li>
+<li><b>DIN VDE 0100-520, Abschnitt 525:</b> Spannungsfall in Verbraucheranlagen — 3 % für Beleuchtung, 5 % für andere Verbraucher; die Näherungsformeln stehen in Anhang G.</li>
+<li><b>DIN VDE 0298-4:</b> Strombelastbarkeit von Kabeln und Leitungen — die thermische Seite der Dimensionierung (Lektion 16).</li>
+</ul>
+
+<div class="tip"><b>Merksatz:</b> Spannungsfall = Länge × Strom × Widerstand. Kurz, dick, aufgeteilt — so bleibt die Spannung am Verbraucher. Erst rechnen, dann verlegen.</div>
+
+<h2>Übungsaufgabe</h2>
+<p>Steckdosenkreis, 40 m NYM-J 3×1,5 mm², 16 A, einphasig: Wie groß ist der Spannungsfall in Volt und Prozent? Reicht 1,5 mm² — und ab welchem Querschnitt ist die Leitung normgerecht? Schreibt eure Rechnung in die Kommentare unter dem Video.</p>
+
+<div class="faq">
+<h2>Häufige Fragen</h2>
+<h3>Warum muss der Strom hin und zurück gerechnet werden?</h3>
+<p>Der Stromkreis ist geschlossen: Der Strom fließt über den Außenleiter zum Verbraucher und über den Neutralleiter zurück. Beide Leiter haben Widerstand — darum steht der Faktor 2 in der einphasigen Formel. Wer nur die einfache Länge nimmt, unterschätzt den Spannungsfall um die Hälfte.</p>
+<h3>Warum 3 % und nicht mehr?</h3>
+<p>Weil Lampen dunkler leuchten, Motoren schlechter starten und Energie als Wärme verloren geht. DIN 18015-1 setzt die Grenze bei 3 % vom Zähler bis zum Verbraucher; DIN VDE 0100-520 erlaubt für andere Verbraucher als Beleuchtung 5 %.</p>
+<h3>Hilft ein größerer Querschnitt immer?</h3>
+<p>Ja — der Widerstand sinkt mit dem Querschnitt, und der Spannungsfall sinkt mit ihm. Aber auch ein kürzerer Weg oder ein aufgeteilter Stromkreis helfen. Die Rechnung entscheidet, welche Lösung am günstigsten ist.</p>
+</div>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/1177711951622261">tech prof électrique</a> · <a href="https://www.youtube.com/watch?v=FC0gMwESWyM">tech prof</a></p>
+
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div></article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
