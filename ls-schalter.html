@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LS-Schalter B oder C – Auslösekennlinie, Auslösestrom und Beispiele | Lektion 18</title>
+<meta name="description" content="Lektion 18: LS-Schalter B oder C – die zwei Auslöser (thermisch und magnetisch), die Prüfströme 1,13 und 1,45 nach DIN EN 60898-1, die magnetischen Bänder B 3–5, C 5–10, D 10–20, mit zwei Rechenbeispielen (Winkelschleifer 2000 W und Abschaltvermögen Icn).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/ls-schalter.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/ls-schalter.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/ls-schalter.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/ls-schalter.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>LS-Schalter B oder C – die Auslösekennlinie | Lektion 18</h1>
+<p class="sub">B16 oder C16? Ein einziger Buchstabe auf dem Automaten entscheidet, ob der Steckdosenkreis bei jedem Einschalten dunkel wird — oder ob der Schutz bei einem echten Kurzschluss zu spät kommt.</p>
+
+<h2>Was ein LS-Schalter schützt</h2>
+<p>Der Leitungsschutzschalter, kurz LS-Schalter, schützt die Leitung vor Überstrom — also vor zu hoher Erwärmung durch zu viel Strom. Wichtig ist zuerst: Er schützt die Leitung, nicht das angeschlossene Gerät. Dafür hat er zwei Auslöser in einem Gerät. Der thermische Auslöser ist ein Bimetallstreifen: Er erwärmt sich mit dem Strom, biegt sich und löst bei Überlast aus. Der magnetische Auslöser ist eine Spule: Sie zieht den Mechanismus bei einem Kurzschluss in Millisekunden an. Überlast und Kurzschluss sind zwei verschiedene Gefahren, darum braucht es zwei verschiedene Auslöser.</p>
+
+<h2>Thermisch: 1,13 und 1,45 — die zwei Prüfströme</h2>
+<p>Das thermische Verhalten ist in DIN EN 60898-1 festgelegt — und es gilt für B, C und D gleich. Die Norm kennt zwei Prüfströme. Bei 1,13 × In, dem kleinen Prüfstrom, löst der Schalter eine Stunde lang nicht aus. Bei 1,45 × In, dem großen Prüfstrom, muss er innerhalb einer Stunde auslösen. Die Werte gelten bei 30 °C und für Nennströme bis 63 A. Dazwischen liegt die Grauzone: Je höher die Überlast, desto schneller die Auslösung.</p>
+<table>
+<tr><th>Prüfstrom</th><th>Beim B16</th><th>Verhalten</th></tr>
+<tr><td>1,13 × In (kleiner Prüfstrom)</td><td>18,1 A</td><td>keine Auslösung in 1 h</td></tr>
+<tr><td>1,45 × In (großer Prüfstrom)</td><td>23,2 A</td><td>Auslösung innerhalb 1 h</td></tr>
+</table>
+<p>Rechnet es nach: 1,13 × 16 = 18,08 A und 1,45 × 16 = 23,2 A. Merkt euch dabei: Das sind Prüfwerte der Norm, kein Dauerstrom. Wer einen B16 dauerhaft mit 18 Ampere belastet, betreibt ihn an der Grenze.</p>
+
+<h2>Magnetisch: B, C und D — das Band entscheidet</h2>
+<p>Der magnetische Auslöser ist der Unterschied zwischen B und C. Die Charakteristik B löst magnetisch zwischen dem Drei- und Fünffachen des Nennstroms aus, C zwischen dem Fünf- und Zehnfachen, D zwischen dem Zehn- und Zwanzigfachen. Beim 16-A-Schalter heißt das: B16 löst bei 48–80 A aus, C16 bei 80–160 A, D16 bei 160–320 A. Thermisch sind B und C gleich — nur der Magnetauslöser unterscheidet sie. D ist nur für sehr hohe Einschaltströme gedacht, etwa bei Transformatoren und großen Motoren. Das Band ist ein Bereich, keine einzelne Linie: Unterhalb des Bandes löst der Schalter nicht magnetisch aus, oberhalb sicher.</p>
+<table>
+<tr><th>Charakteristik</th><th>Magnetisches Band</th><th>Beim 16-A-Schalter</th></tr>
+<tr><td>B</td><td>3–5 × In</td><td>B16: 48–80 A</td></tr>
+<tr><td>C</td><td>5–10 × In</td><td>C16: 80–160 A</td></tr>
+<tr><td>D</td><td>10–20 × In</td><td>D16: 160–320 A</td></tr>
+</table>
+
+<h2>Rechenbeispiel 1: Winkelschleifer 2000 W am B16</h2>
+<p>Ein Winkelschleifer mit 2000 W hängt an einem Steckdosenkreis mit B16. Zuerst der Nennstrom:</p>
+<div class="formel">Nennstrom: 2000 W / 230 V = 8,7 A</div>
+<p>Doch beim Einschalten zieht der Motor kurz das Siebenfache des Nennstroms:</p>
+<div class="formel">Einschaltstrom: 7 × 8,7 A ≈ 60 A</div>
+<p>Jetzt die Bänder vergleichen: 60 A liegen mitten im magnetischen Band des B16 (48–80 A) — der Schalter kann also beim Einschalten auslösen. Der C16 dagegen hält bis 80 A: 60 A liegen unterhalb seines Bandes (80–160 A). Der C16 bleibt drin, der B16 fliegt raus. Der Einschaltstrom ist kurz, aber echt — und der Magnetauslöser kennt keine Geduld. Darum löst ein B16 an einem Schleifer immer wieder aus, obwohl der Nennstrom von 8,7 A weit unter 16 A liegt.</p>
+
+<h2>Rechenbeispiel 2: Icn — 6 kA oder 10 kA?</h2>
+<p>Auf dem Schalter steht Icn — 6 kA oder 10 kA. Das ist das Bemessungsabschaltvermögen: der größte Kurzschlussstrom, den der Schalter sicher trennen kann, ohne selbst zu versagen. Die Regel ist einfach: Das Abschaltvermögen muss über dem möglichen Kurzschlussstrom an der Einbaustelle liegen. In den meisten Wohnhäusern reicht Icn 6 kA. Liegt der mögliche Kurzschlussstrom höher — etwa direkt hinter dem Zähler mit kurzem Weg zum Trafo — braucht ihr 10 kA.</p>
+
+<h2>Die Auswahlregel</h2>
+<p>DIN VDE 0100-430 verlangt für den Schutz bei Überstrom: Ib ≤ In ≤ Iz und I2 ≤ 1,45 × Iz — der Betriebsstrom muss unter dem Nennstrom liegen, der Nennstrom unter der Strombelastbarkeit der Leitung. Daraus folgt die Auswahlregel: B für Licht- und Steckdosenkreise ohne Einschaltstrom — der Normalfall im Haus. C für Motoren, Transformatoren und Entladungslampen mit Einschaltstrom. Und eine Warnung zum Schluss: Niemals einen größeren Nennstrom einbauen, nur damit der Schalter nicht mehr auslöst. Ein B20 statt B16 verschiebt nur das Problem — die Leitung ist dann nicht mehr geschützt. Sucht die Ursache: falsche Kennlinie, defektes Gerät oder zu viele Lasten an einem Kreis.</p>
+
+<h2>Normen im Überblick</h2>
+<ul>
+<li><b>DIN EN 60898-1 (DIN VDE 0641-11):</b> Leitungsschutzschalter für Hausinstallationen — thermische Prüfströme 1,13 und 1,45 × In, magnetische Bänder B 3–5, C 5–10, D 10–20 × In.</li>
+<li><b>DIN VDE 0100-430:</b> Schutz bei Überstrom — Ib ≤ In ≤ Iz und I2 ≤ 1,45 × Iz; der Überstromschutz muss so gewählt sein, dass die Leitung nie über ihre Belastbarkeit hinaus erwärmt wird.</li>
+<li><b>DIN VDE 0298-4:</b> Strombelastbarkeit von Kabeln und Leitungen — die thermische Seite der Dimensionierung (Lektion 16).</li>
+</ul>
+
+<div class="tip"><b>Merksatz:</b> B und C sind thermisch gleich — nur das magnetische Band unterscheidet sie. B löst früher aus, C hält den Einschaltstrom. Wählt die Kennlinie nach der Last, nie den Nennstrom nach der Bequemlichkeit.</div>
+
+<h2>Übungsaufgabe</h2>
+<p>Ein Motor zieht beim Einschalten 120 A. Der Kreis ist mit einem B20 abgesichert. Löst der Schalter beim Einschalten magnetisch aus — und was ändert ein C20 daran? Rechnet beide Bänder aus (B20 und C20) und schreibt eure Antwort in die Kommentare unter dem Video.</p>
+
+<div class="faq">
+<h2>Häufige Fragen</h2>
+<h3>Warum löst mein B16 beim Winkelschleifer aus?</h3>
+<p>Weil der Einschaltstrom des Motors kurz rund 60 A erreicht — mitten im magnetischen Band des B16 (48–80 A). Ein C16 hält bis 80 A und bleibt drin. Die Lösung ist die richtige Kennlinie, nicht ein größerer Nennstrom.</p>
+<h3>Was bedeuten 1,13 und 1,45?</h3>
+<p>Das sind die Prüfströme der Norm DIN EN 60898-1: Bei 1,13 × In löst der Schalter eine Stunde lang nicht aus, bei 1,45 × In muss er innerhalb einer Stunde auslösen. Sie gelten für B, C und D gleich und bei 30 °C Umgebungstemperatur.</p>
+<h3>Was ist Icn — 6 kA oder 10 kA?</h3>
+<p>Icn ist das Bemessungsabschaltvermögen: der größte Kurzschlussstrom, den der Schalter sicher trennen kann. 6 kA reicht für die meisten Wohnhäuser; wo der mögliche Kurzschlussstrom höher liegt — zum Beispiel nahe am Zähler mit kurzem Weg zum Trafo — braucht ihr 10 kA.</p>
+</div>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/1082611808177974">tech prof électrique</a> · <a href="https://www.youtube.com/watch?v=p80XcbidRGU">tech prof</a></p>
+
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div></article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
