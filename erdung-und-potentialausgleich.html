@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Erdung und Potentialausgleich einfach erklärt | Lektion 20</title>
+<meta name="description" content="Lektion 20: Erdung und Potentialausgleich — Fundamenterder, Haupterdungsschiene, DIN VDE 0100-410 und 0100-701 — mit zwei Rechenbeispielen (1667 Ohm und 230 mA).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/erdung-und-potentialausgleich.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/erdung-und-potentialausgleich.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/erdung-und-potentialausgleich.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/erdung-und-potentialausgleich.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Erdung und Potentialausgleich – Lektion 20</h1>
+<p class="sub">Ohne Erdung wird dein FI-Schalter zum Zuschauer: 230 Volt an der Waschmaschine, und nichts löst aus.</p>
+<p>Stell dir vor: In der Waschmaschine löst sich ein Draht und berührt das Metallgehäuse. Das Gehäuse steht jetzt unter 230 Volt — und nichts passiert. Kein Schalter löst aus, keine Sicherung fliegt. Wer das Gehäuse anfasst, bekommt den vollen Strom ab. Genau diesen Fall verhindern Erdung, Potentialausgleich und FI-Schalter gemeinsam. Normen: DIN VDE 0100-410, DIN VDE 0100-540, DIN VDE 0100-701 und DIN 18014.</p>
+
+<h2>Was ist Erdung?</h2>
+<p>Erdung verbindet alle berührbaren Metallgehäuse — Waschmaschine, Herd, Verteiler — über den Schutzleiter, grün-gelb, mit dem Erdreich. Tritt ein Fehler auf, fließt der Fehlerstrom über den Erder ab, statt durch deinen Körper. Der Schutzleiter wird niemals geschaltet und niemals unterbrochen: Er ist der stille Schutz im Hintergrund, der nur im Fehlerfall arbeitet.</p>
+<p>Ohne Erdung hat der Fehlerstrom keinen Weg in die Erde. Das Gehäuse bleibt unter Spannung stehen, und der FI-Schalter sieht nichts: Er misst nur den Differenzstrom, der über ihn zurückfließt. Fließt kein Fehlerstrom, löst er nicht aus. Darum ist die Erdung die Voraussetzung dafür, dass der FI überhaupt schützen kann.</p>
+
+<h2>Die Erder: Fundamenterder, Ringerder, Tiefenerder</h2>
+<p>Der Erder ist der elektrische Kontakt mit dem Erdreich. Im Neubau ist der Fundamenterder nach DIN 18014 der Standard: ein geschlossener Ring aus Bandstahl, der im Beton des Fundaments liegt und mit der Bewehrung verbunden wird. Ist kein Fundamenterder möglich — zum Beispiel bei einer Sanierung — kommt der Ringerder zum Einsatz: ein Ring aus blankem Kupfer oder Edelstahl um das Gebäude herum. Die dritte Bauform ist der Tiefenerder: ein oder mehrere Stäbe, die senkrecht tief in die Erde getrieben werden. Alle drei haben dasselbe Ziel: einen möglichst kleinen Erdungswiderstand.</p>
+
+<h2>Hauptpotentialausgleich: die Haupterdungsschiene</h2>
+<p>Der Potentialausgleich sorgt dafür, dass alle leitfähigen Teile im Haus auf demselben Potential liegen. Im Hausanschlussraum laufen alle Leitungen auf der Haupterdungsschiene zusammen — kurz HES: der Schutzleiter der Anlage, der Erdungsleiter zum Fundamenterder und die Schutzpotentialausgleichsleiter — Wasserrohr, Gasrohr, Heizung, Stahlkonstruktion und Blitzschutzanlage. Weil alles an einer einzigen Schiene hängt, kann zwischen zwei berührbaren Teilen keine gefährliche Spannung entstehen. Der Hauptpotentialausgleichsleiter hat mindestens 6 Quadratmillimeter Kupfer (DIN VDE 0100-540); die Rohranschlüsse 2,5 Quadratmillimeter bei geschützter und 4 Quadratmillimeter bei ungeschützter Verlegung.</p>
+
+<h2>Im Bad: DIN VDE 0100-701</h2>
+<p>Im Bad ist die Gefahr am größten: Wasser senkt den Körperwiderstand, und der Mensch steht oft barfuß. Darum gilt DIN VDE 0100-701: Alle Stromkreise im Bad brauchen einen FI mit höchstens 30 Milliampere. Dazu kommt der zusätzliche Potentialausgleich: Alle Rohrsysteme — Wasser, Abwasser, Heizung, Gas — werden nahe beim Eintritt ins Bad miteinander und mit dem Schutzleiter verbunden. Metallene Badewannen müssen seit 2008 nicht mehr zwingend einbezogen werden, wenn der Hauptpotentialausgleich besteht — die Rohre aber schon.</p>
+
+<h2>Rechenbeispiel 1: Wie groß darf der Erdungswiderstand sein?</h2>
+<p>Im TT-System schützt der FI-Schalter vor indirektem Berühren — aber nur, wenn der Erdungswiderstand klein genug ist. Die Norm DIN VDE 0100-410 sagt: Die Berührungsspannung am fehlerhaften Gehäuse darf höchstens 50 Volt betragen. Daraus folgt die Bedingung für den Erdungswiderstand R_A:</p>
+<div class="formel">R_A ≤ 50 V / IΔn</div>
+<p>Beim FI mit 30 Milliampere sind das 50 Volt geteilt durch 0,03 Ampere — also 1667 Ohm. Beim FI mit 300 Milliampere: 50 Volt geteilt durch 0,3 Ampere — also 167 Ohm. Merke: Das ist der theoretische Höchstwert. In der Praxis streben wir einen viel kleineren Wert an, weil der Erdungswiderstand mit der Feuchte des Bodens und der Jahreszeit schwankt.</p>
+
+<h2>Rechenbeispiel 2: 230 Milliampere durch den Körper</h2>
+<p>Jetzt rechnen wir, was ohne Schutzleiter passiert. Der Körperwiderstand liegt bei etwa 1000 Ohm. An 230 Volt fließen dann:</p>
+<div class="formel">I = U / R = 230 V / 1000 Ω = 0,23 A = 230 mA</div>
+<p>230 Milliampere durch den Körper — mehr als das <b>Siebenfache</b> des FI-Auslösestroms von 30 Milliampere (230 / 30 ≈ 7,7). Schon ab etwa 30 Milliampere kann Herzkammerflimmern einsetzen. Mit Schutzleiter nimmt der Fehlerstrom den niederohmigen Weg über die Erde, und der FI löst in unter 0,3 Sekunden aus. Merke: Der FI begrenzt die <b>Dauer</b> des Stroms — nicht seine Höhe. Darum gehören PE und FI immer zusammen.</p>
+
+<h2>Die häufigsten Fehler auf der Baustelle</h2>
+<ul>
+<li><b>Die Haupterdungsschiene vergessen</b> — Rohre hängen frei in der Luft, statt an der HES zu hängen. Dann steht zwischen Rohr und Gehäuse die volle Fehlerspannung.</li>
+<li><b>Den Schutzleiter als Neutralleiter missbrauchen</b> — grün-gelb ist niemals ein Betriebsleiter. Wer den PE als N benutzt, nimmt dem Schutz seine einzige Aufgabe.</li>
+<li><b>Den Erdungswiderstand nie messen</b> — ein Erder, der nie geprüft wurde, ist eine Vermutung, keine Sicherheit. Der Wert gehört ins Prüfprotokoll.</li>
+<li><b>Metallene Wasserleitung als Erder nutzen</b> — seit 1990 unzulässig. Kunststoffleitungen haben diese alte Praxis ohnehin beendet.</li>
+</ul>
+
+<div class="tip"><b>Merksatz:</b> Erdung gibt dem Fehlerstrom einen Weg in die Erde — der Potentialausgleich sorgt dafür, dass zwischen zwei berührbaren Teilen keine gefährliche Spannung steht. Beides zusammen macht den FI erst zum Lebensretter.</div>
+
+<h2>Übungsaufgabe</h2>
+<p>Ein TT-System wird mit einem FI-Schalter von 100 Milliampere geschützt. Wie groß darf der Erdungswiderstand R_A höchstens sein? Rechne mit der Formel aus dieser Lektion und schreib deine Antwort in die Kommentare unter dem Video. Weiter geht es morgen mit Lektion 21.</p>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/61558968189552/posts/957633673966534">tech prof électrique</a> · <a href="https://www.youtube.com/watch?v=GNgZX8WlTkU">tech prof</a></p>
+
+<div class="faq">
+<h2>Häufige Fragen</h2>
+<h3>Warum löst der FI ohne Erdung nicht aus?</h3>
+<p>Weil der FI nur den Differenzstrom misst, der über ihn zurückfließt. Ohne Erdung und ohne Schutzleiter hat der Fehlerstrom keinen Weg in die Erde — das Gehäuse bleibt unter Spannung stehen, und es fließt kein Differenzstrom, den der FI erkennen könnte.</p>
+<h3>Muss die Badewanne geerdet werden?</h3>
+<p>Seit der Fassung 2008 der DIN VDE 0100-701 müssen metallene Badewannen nicht mehr zwingend in den zusätzlichen Potentialausgleich einbezogen werden, wenn der Hauptpotentialausgleich besteht. Die Rohrsysteme im Bad müssen aber weiterhin einbezogen werden — und alle Stromkreise brauchen einen FI mit höchstens 30 Milliampere.</p>
+<h3>Wie groß darf der Erdungswiderstand sein?</h3>
+<p>Im TT-System mit FI gilt: R_A mal IΔn darf höchstens 50 Volt ergeben. Beim FI 30 Milliampere sind das rechnerisch 1667 Ohm, beim FI 300 Milliampere 167 Ohm. In der Praxis wird ein deutlich kleinerer Wert angestrebt.</p>
+</div>
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div></article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
