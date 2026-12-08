@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FI-Schalter (RCD) 30 mA einfach erklärt – Auslösezeit, Typ A und Prüftaste | Lektion 19</title>
+<meta name="description" content="Lektion 19: Der FI-Schalter (RCD) 30 mA – Summenstromwandler, Auslösezeit 0,3 s, Typ A und Prüftaste – mit zwei Rechenbeispielen (Körperstrom 230 mA, Erdungswiderstand 1667 Ohm).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/fi-schalter.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/fi-schalter.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/fi-schalter.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/fi-schalter.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Der FI-Schalter (RCD) 30 mA – Lektion 19</h1>
+<p class="sub">30 Milliampere können dich töten. Der FI trennt den Stromkreis in unter 0,3 Sekunden – bevor es tödlich wird.</p>
+
+<h2>Was ist ein FI-Schalter?</h2>
+<p>FI steht für Fehlerstrom, auf Englisch heißt das Gerät RCD (Residual Current Device). Im Inneren sitzt ein Summenstromwandler: ein Ringkern, durch den alle Leiter führen – Außenleiter und Neutralleiter. Im fehlerfreien Zustand fließt genauso viel Strom hin wie zurück, die Summe ist null. Fließt ein Teil des Stroms über einen Fehlerweg ab – zum Beispiel durch deinen Körper zur Erde – ist die Summe nicht mehr null. Der Wandler erkennt die Differenz und löst das Schaltschloss aus. Der FI schaltet den betroffenen Stromkreis allpolig ab, also auch den Neutralleiter. Merke: Der FI begrenzt nicht den Strom – er begrenzt die Zeit, die er durch dich fließt.</p>
+<p>Der FI ist ein Zusatzschutz nach DIN VDE 0100-410. Er ersetzt weder den Basisschutz noch den Fehlerschutz und er schützt nicht vor Überstrom – dafür ist der Leitungsschutzschalter da. Seine Aufgabe ist eine einzige: Fehlerströme gegen Erde so schnell zu trennen, dass sie nicht tödlich werden. Seit Oktober 2018 müssen in Deutschland alle Steckdosenstromkreise bis 32 Ampere für Laien und alle Beleuchtungsstromkreise in Wohnungen mit einem FI von höchstens 30 Milliampere geschützt sein.</p>
+
+<h2>Die drei Zahlen, die Leben retten</h2>
+<p>Erstens: Der Bemessungsfehlerstrom IΔn beträgt 30 Milliampere – das ist der Höchstwert für den Personenschutz. Zweitens: die Auslösezeit. Bei genau 30 Milliampere löst der FI spätestens nach 0,3 Sekunden aus; bei fünfmal so viel, also 150 Milliampere, sind es höchstens 0,04 Sekunden. Je größer der Fehlerstrom, desto schneller die Auslösung – diese Zeiten stehen in der Gerätenorm DIN EN 61008-1. Drittens: Die Berührungsspannung darf dauerhaft höchstens 50 Volt betragen. Diese drei Werte gehören zusammen: Der kleine Auslösestrom, die kurze Zeit und die begrenzte Berührungsspannung machen den Schutz erst vollständig.</p>
+
+<h2>Rechenbeispiel 1: Strom durch den Körper</h2>
+<p>Was passiert ohne FI? Du berührst ein defektes Gerät, dein Körperwiderstand liegt bei etwa 1000 Ohm. Nach dem Ohmschen Gesetz fließt dann:</p>
+<div class="formel">I = U / R = 230 V / 1000 Ω = 0,23 A = 230 mA</div>
+<p>230 Milliampere durch den Körper – das ist fast achtmal so viel wie 30 Milliampere (230 / 30 ≈ 7,7). Schon 30 Milliampere können Herzkammerflimmern auslösen, eine lebensbedrohliche Herzrhythmusstörung. Mit FI trennt der Schalter in unter 0,3 Sekunden – bevor es tödlich wird. Ohne FI fließen die 230 Milliampere einfach weiter, bis jemand den Stromkreis trennt. Darum ist der FI kein Luxus, sondern die Einrichtung, die zwischen einem Stromschlag und einem tödlichen Unfall steht.</p>
+
+<h2>Rechenbeispiel 2: Wie groß darf der Erdungswiderstand sein?</h2>
+<p>Im TT-System begrenzt der Erdungswiderstand den Fehlerstrom. Die Norm verlangt: Erdungswiderstand mal Bemessungsfehlerstrom darf höchstens 50 Volt ergeben (R<sub>A</sub> × IΔn ≤ 50 V). Daraus folgt der größte zulässige Erdungswiderstand:</p>
+<div class="formel">R<sub>A</sub> ≤ 50 V / 0,03 A = 1667 Ω</div>
+<p>Euer Erdungswiderstand muss kleiner sein als 1667 Ohm, sonst schützt der FI im TT-System nicht rechtzeitig – die Berührungsspannung könnte über 50 Volt steigen, bevor der FI auslöst. Ein guter Wert liegt weit darunter, zum Beispiel unter 100 Ohm. Merkt euch die Richtung: Je kleiner der Erdungswiderstand, desto sicherer. Wer einen hohen Erdungswiderstand misst, muss den Erder verbessern – nicht den FI durch einen mit größerem Auslösestrom ersetzen.</p>
+
+<h2>Welcher Typ muss es sein?</h2>
+<ul>
+<li><b>Typ AC</b> erkennt nur sinusförmigen Wechselstrom. Er ist in Deutschland nach DIN VDE 0100-530 nicht mehr zugelassen – moderne Geräte erzeugen auch pulsierende Gleichfehlerströme, die er gar nicht sieht.</li>
+<li><b>Typ A</b> erkennt zusätzlich pulsierende Gleichfehlerströme. Er ist seit 2018 der Mindeststandard in Deutschland und der richtige Typ für fast alle Stromkreise im Haus.</li>
+<li><b>Typ B</b> erkennt auch glatte Gleichfehlerströme. Er gehört an Wallboxen für Elektroautos und an Photovoltaikanlagen, wo glatte Gleichfehlerströme auftreten können.</li>
+</ul>
+<p>Die Typen bauen aufeinander auf: Typ B kann alles, was Typ A kann, und Typ A alles, was Typ AC kann – niemals umgekehrt. Wer einen alten Typ AC im Verteiler findet, sollte ihn gegen Typ A tauschen lassen.</p>
+
+<h2>Die Prüftaste – einmal im Monat</h2>
+<p>Jeder FI hat eine Prüftaste, meist gelb und mit „T“ beschriftet. Sie erzeugt künstlich einen kleinen Fehlerstrom und muss den FI zum Auslösen bringen. Drückt sie einmal im Monat. Löst der FI nicht aus, tauscht ihn sofort aus – ein FI, der nicht auslöst, schützt niemanden. Diese Prüfung dauert fünf Sekunden. Die ausführliche Prüfung mit Messgerät – Auslösestrom und Auslösezeit – gehört zur Erstprüfung nach DIN VDE 0100-600 und zur wiederkehrenden Prüfung durch die Elektrofachkraft.</p>
+
+<div class="tip"><b>Merksatz:</b> 30 mA, höchstens 0,3 Sekunden, höchstens 50 Volt – und die Prüftaste einmal im Monat. Der FI begrenzt nicht den Strom, er begrenzt die Zeit.</div>
+
+<h2>Übungsaufgabe</h2>
+<p>Ein TT-System hat einen gemessenen Erdungswiderstand von 2000 Ohm. Der FI hat einen Bemessungsfehlerstrom von 30 Milliampere. Schützt der FI rechtzeitig? Rechne R<sub>A</sub> × IΔn und vergleiche mit 50 Volt. Schreib deine Antwort in die Kommentare unter dem Video. Weiter geht es morgen mit Lektion 20: Erdung und Potentialausgleich.</p>
+
+<div class="faq">
+<h2>Häufige Fragen</h2>
+<h3>Warum löst mein FI aus, obwohl nichts angeschlossen ist?</h3>
+<p>Weil schon kleine Fehlerströme gegen Erde ausreichen – zum Beispiel Feuchtigkeit in einer Außensteckdose, ein beschädigtes Kabel oder ein Gerät mit hohem Ableitstrom. Der FI vergleicht Hin- und Rückstrom: Fehlt auch nur ein Teil, löst er aus. Sucht den Fehlerstromkreis, statt den FI zu überbrücken oder auszubauen.</p>
+<h3>Warum reicht Typ AC nicht mehr?</h3>
+<p>Moderne Geräte – LED-Treiber, Schaltnetzteile, Waschmaschinen – erzeugen pulsierende Gleichfehlerströme, die ein Typ-AC-Gerät gar nicht erkennt. Darum ist Typ AC in Deutschland nach DIN VDE 0100-530 nicht mehr zugelassen; Typ A ist seit 2018 der Mindeststandard.</p>
+<h3>Was heißt R<sub>A</sub> ≤ 1667 Ω?</h3>
+<p>Im TT-System begrenzt der Erdungswiderstand den Fehlerstrom. Die Norm verlangt R<sub>A</sub> × IΔn ≤ 50 V, also R<sub>A</sub> ≤ 50 V / 0,03 A = 1667 Ω. Ist der Erdungswiderstand größer, kann die Berührungsspannung über 50 Volt steigen, bevor der FI auslöst. Gute Werte liegen weit darunter, zum Beispiel unter 100 Ohm.</p>
+</div>
+<div class="videoblock"><b>🎬 Diese Lektion als Video ansehen:</b><br><a href="https://www.facebook.com/61558968189552/posts/3136718356673197">tech prof électrique</a> · <a href="https://youtu.be/uKWo5ghT13g">tech prof</a></div>
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div></article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
