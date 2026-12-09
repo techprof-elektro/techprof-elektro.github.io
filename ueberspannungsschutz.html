@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Überspannungsschutz Typ 1, 2, 3 – Blitzstromableiter, Up und die 1,0-kV-Reserve | Lektion 21</title>
+<meta name="description" content="Lektion 21: Überspannungsschutz Typ 1, 2 und 3 — Blitzstromableiter (Iimp 12,5 kA), Überspannungsableiter (Up höchstens 1,5 kV), Feinschutz (Uoc 6 kV) — mit zwei Rechenbeispielen (1,0 kV Reserve, 1.600 € Schaden).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/ueberspannungsschutz.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/ueberspannungsschutz.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/ueberspannungsschutz.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/ueberspannungsschutz.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Überspannungsschutz Typ 1, 2, 3 – Lektion 21</h1>
+<p class="sub">Ein Blitz. Eine Sekunde. 1.600 Euro Schaden — drei kleine Geräte verhindern das.</p>
+<p>Video zur Lektion: <a href="https://www.youtube.com/watch?v=xvpwdoR5qC8" rel="noopener">Überspannungsschutz Typ 1, 2, 3 einfach erklärt | Lektion 21</a> (10. Dezember 2026, 19:00). Normen: DIN VDE 0100-443, DIN VDE 0100-534, DIN EN 61643-11.</p>
+
+<h2>Was ist eine Überspannung?</h2>
+<p>Ein Blitz schlägt ein — direkt ins Haus oder in eine Leitung in der Nähe. In Millionstel Sekunden steigt die Spannung auf mehrere tausend Volt. Auch Schalthandlungen im Netz erzeugen solche Spitzen. Unsere Geräte sind nur für 230 Volt gebaut: Eine Spitze von mehreren tausend Volt zerstört Fernseher, Router und Heizungssteuerung — oft ohne sichtbare Spuren von außen. Der Schaden zeigt sich erst, wenn nichts mehr angeht.</p>
+<p>Die Norm DIN VDE 0100-443 verlangt seit 2016 bei Neubau und Erweiterung einen Überspannungsschutz. Auswahl und Errichtung regelt die DIN VDE 0100-534, die Prüfklassen I, II und III die DIN EN 61643-11. In der Praxis heißt das: Wer heute einen Verteiler neu baut oder erweitert, plant den Überspannungsschutz von Anfang an mit ein.</p>
+
+<h2>Die drei Typen im Überblick</h2>
+<ol>
+<li><b>Typ 1 — Blitzstromableiter:</b> am Hausanschluss, im Zählerplatz; Welle 10/350 µs, Blitzstrom Iimp 12,5 kA je Pol.</li>
+<li><b>Typ 2 — Überspannungsableiter:</b> im Verteiler; Welle 8/20 µs, Nennableitstoßstrom In 20 kA, Schutzpegel Up höchstens 1,5 kV.</li>
+<li><b>Typ 3 — Feinschutz:</b> direkt am Endgerät, etwa in der Steckdosenleiste; kombinierte Welle Uoc 6 kV.</li>
+</ol>
+<p>Alle drei Stufen zusammen bilden das Schutzkonzept — keine von ihnen allein reicht aus.</p>
+
+<h2>Typ 1 — der Blitzstromableiter</h2>
+<p>Typ 1 sitzt am Hausanschluss, im Zählerplatz, und nimmt den Blitzteilstrom auf. Geprüft wird er mit der Blitzstoßstrom-Welle 10 durch 350 Mikrosekunden: ein langer, energiereicher Stoß, wie ihn ein direkter oder naher Blitzeinschlag erzeugt. Der Blitzstrom Iimp liegt bei 12,5 Kiloampere je Pol. Meist arbeitet Typ 1 mit einer Funkenstrecke: Sie zündet erst bei der Überspannung und leitet den riesigen Strom sicher in die Erde ab. Im Ruhezustand fließt durch sie nichts — sie stört den normalen Betrieb nicht.</p>
+
+<h2>Typ 2 und Typ 3 — begrenzen und feinschützen</h2>
+<p>Typ 2 ist der Überspannungsableiter im Verteiler. Er fängt den Rest ab, was Typ 1 übrig lässt — geprüft mit 8 durch 20 Mikrosekunden, Nennableitstoßstrom In 20 Kiloampere. Sein Schutzpegel Up liegt bei höchstens 1,5 Kilovolt: Höher lässt er die Spannung am Gerät nicht steigen. Er arbeitet meist mit einem Varistor, dessen Widerstand bei Überspannung schlagartig klein wird. Typ 3 ist der Feinschutz direkt am Endgerät — in der Steckdosenleiste vor Fernseher oder Computer. Geprüft wird er mit einer kombinierten Welle Uoc 6 Kilovolt. Er schützt die empfindliche Elektronik, die schon bei wenigen hundert Volt Schaden nimmt.</p>
+
+<h2>Koordination: Drei Stufen, ein Team</h2>
+<p>Die drei Stufen müssen zusammenarbeiten, sonst greift nur eine — und die anderen bleiben untätig. Zwischen Typ 1 und Typ 2 braucht es mindestens 10 Meter Leitung, oder eine Entkopplungsdrossel: Die Leitungslänge sorgt dafür, dass Typ 1 zuerst anspricht und Typ 2 den Rest übernimmt. Und die Anschlussleitungen am Ableiter müssen kurz sein — insgesamt unter 0,5 Meter, hin und zurück zusammen. Jeder Zentimeter mehr erhöht den Schutzpegel: Bei einem steilen Stoß fallen pro Meter Leitung rund 1000 Volt zusätzlich ab.</p>
+
+<h2>Rechnen wir: die 1,0-kV-Reserve</h2>
+<p>Ein Gerät der Überspannungskategorie II hält eine Stoßspannung von 2,5 Kilovolt aus. Unser Typ-2-Ableiter begrenzt auf 1,5 Kilovolt. Die Reserve ist also:</p>
+<div class="formel">Reserve = 2,5 kV − Up = 2,5 kV − 1,5 kV = 1,0 kV</div>
+<p>Ein Kilovolt Reserve — das ist der Abstand zwischen dem, was der Ableiter durchlässt, und dem, was das Gerät aushält. Merke: Der Schutzpegel muss immer unter der Stehstoßspannung des Geräts liegen. Liegt er darüber, schützt der Ableiter nur auf dem Papier — das Gerät sieht die volle Spitze trotzdem.</p>
+
+<h2>Rechnen wir: die Euro-Rechnung</h2>
+<p>Ein Kombiableiter Typ 1 plus 2 kostet etwa 150 bis 300 Euro. Ein einziger Blitzeinschlag in der Nähe kostet dich den Fernseher für 800 Euro, den Router für 200 Euro und die Heizungssteuerung für 600 Euro. Zusammen:</p>
+<div class="formel">800 € + 200 € + 600 € = 1.600 €</div>
+<p>1.600 Euro Schaden gegen höchstens 300 Euro Schutz — der Ableiter kostet weniger als ein Fünftel des Schadens. Und er schützt nicht nur einmal: Nach dem Gewitter steht er für das nächste bereit. Wer den Ableiter spart, spart am falschen Ende — die Versicherung ersetzt die Geräte, aber nicht die Tage ohne Heizungssteuerung und Internet.</p>
+
+<h2>Die häufigsten Fehler</h2>
+<ul>
+<li><b>Nur Typ 3 in der Steckdosenleiste,</b> ohne Typ 1 und 2 davor — der Feinschutz wird überlastet und zerstört.</li>
+<li><b>Anschlussleitungen zu lang verlegt</b> — jeder Meter erhöht den Schutzpegel um rund 1000 Volt.</li>
+<li><b>Ableiter nach Jahren nie geprüft</b> — die Statusanzeige (grün oder rot) zeigt, ob das Gerät noch schützt; ein defekter Ableiter muss ersetzt werden.</li>
+</ul>
+
+<div class="tip"><b>Merksatz:</b> Drei Stufen schützen nur als Team — Typ 1 nimmt den Blitz, Typ 2 begrenzt die Spannung, Typ 3 schützt das Endgerät. Wer nur eine Stufe einbaut, hat auf dem Papier geschützt und in der Praxis verloren.</div>
+
+<h2>Übungsaufgabe</h2>
+<p>Habt ihr bei euch zu Hause schon einen Überspannungsschutz im Verteiler? Schaut nach — und schreibt in die Kommentare unter dem Video, welchen Typ ihr gefunden habt. Weiter geht es morgen mit Lektion 22: Zählerplatz und Hauptverteilung.</p>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/61558968189552/posts/933449106424864">tech prof électrique</a> · <a href="https://www.youtube.com/watch?v=xvpwdoR5qC8">tech prof</a></p>
+
+<div class="faq">
+<h2>Häufige Fragen</h2>
+<h3>Brauche ich Typ 1, wenn ich keinen äußeren Blitzschutz habe?</h3>
+<p>Ja, in der Regel schon. Die DIN VDE 0100-443 verlangt seit 2016 bei Neubau und Erweiterung einen Überspannungsschutz — auch ohne äußere Blitzschutzanlage. Typ 1 gehört an den Hausanschluss, wenn mit Blitzteilströmen zu rechnen ist, etwa bei Freileitungseinspeisung. In der Praxis ist der Kombiableiter Typ 1 plus 2 die übliche Lösung am Zählerplatz.</p>
+<h3>Reicht ein Typ-3-Ableiter in der Steckdosenleiste allein?</h3>
+<p>Nein. Typ 3 ist nur der Feinschutz für das Endgerät. Er kann die Energie eines Blitzes nicht allein aufnehmen — ohne Typ 1 und Typ 2 davor wird er überlastet und zerstört. Die drei Stufen gehören zusammen, mit mindestens 10 Metern Leitung oder einer Entkopplung zwischen Typ 1 und Typ 2.</p>
+<h3>Warum müssen die Anschlussleitungen so kurz sein?</h3>
+<p>Weil bei einem steilen Stoß pro Meter Leitung rund 1000 Volt zusätzlich abfallen. Lange Anschlussleitungen erhöhen den Schutzpegel — der Ableiter begrenzt dann zwar auf 1,5 Kilovolt, aber am Gerät kommen deutlich mehr an. Darum gilt: Anschlussleitungen insgesamt unter 0,5 Meter.</p>
+</div>
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div></article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
