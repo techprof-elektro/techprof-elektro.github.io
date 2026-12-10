@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zählerplatz und Hauptverteilung – APZ, SLS 35 A und 24,15 kW | Lektion 22</title>
+<meta name="description" content="Lektion 22, Freitag-Challenge: Zählerplatz nach DIN VDE-AR-N 4100 — AAR, Zählerfeld, RfZ, APZ, SLS 35 A, Überspannungsschutz — mit Rechenbeispiel (24,15 kW gegen 32 kW).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/zaehlerplatz-und-hauptverteilung.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/zaehlerplatz-und-hauptverteilung.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/zaehlerplatz-und-hauptverteilung.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/zaehlerplatz-und-hauptverteilung.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Zählerplatz und Hauptverteilung – Lektion 22</h1>
+<p class="sub">Ein Zählerfeld, 35 Ampere, PV und Wallbox geplant — der Installateur sagt: „Das reicht völlig.“ Freitag ist Challenge: Wir prüfen den Fall Punkt für Punkt.</p>
+<p>Normen dieser Lektion: DIN VDE-AR-N 4100, DIN VDE 0100-443, DIN VDE 0100-534 und DIN 18015-1.</p>
+
+<h2>Der Fall</h2>
+<p>Ein neues Einfamilienhaus bekommt einen neuen Zählerschrank. Geplant sind eine PV-Anlage auf dem Dach und eine Wallbox mit 11 Kilowatt in der Garage. Eingebaut ist genau ein Zählerfeld. Ein APZ-Feld gibt es nicht. Im Vorzählerbereich sitzt kein Überspannungsschutz. Und der selektive Hauptleitungsschutzschalter, kurz SLS, hat 35 Ampere. Vier Punkte also, die man sich merken sollte: ein Feld, kein APZ, kein Überspannungsschutz, SLS 35 Ampere. In dieser Lektion legen wir jeden Punkt neben die Norm — die Abstimmung am Ende gehört euch.</p>
+
+<h2>Aufbau nach DIN VDE-AR-N 4100</h2>
+<p>Die Anwendungsregel beschreibt den Zählerplatz als System fester Funktionsflächen. Oben liegt der anlagenseitige Anschlussraum, der AAR, mit 300 Millimetern Höhe. Darunter folgt das Zählerfeld mit 450 Millimetern: 300 Millimeter für die Messeinrichtung und 150 Millimeter für den Raum für Zusatzanwendungen, den RfZ. Dort finden Geräte des Netz- oder Messstellenbetreibers Platz, etwa das Smart-Meter-Gateway oder Steuertechnik — als Stromkreisverteiler darf der RfZ nicht dienen. Unten liegt der netzseitige Anschlussraum, der NAR, mit dem SLS als Trenn- und Schutzeinrichtung: laienbedienbar, sperrbar und plombierbar. Dazu gehört das APZ-Feld, der Abschlusspunkt Zählerplatz, mindestens 300 Millimeter hoch, mit eigener plombierbarer Abdeckung und einer Datenleitung zum Hausanschlusspunkt, über die die Kommunikationstechnik angebunden wird.</p>
+
+<h2>Überspannungsschutz und Planung nach DIN 18015</h2>
+<p>Die DIN VDE 0100-443 verlangt seit 2016 bei Neubau und Erweiterung einen Überspannungsschutz; Auswahl und Errichtung regelt die DIN VDE 0100-534. Ein Kombiableiter Typ 1 plus 2 kann im netzseitigen Anschlussraum, also im Vorzählerbereich, sitzen und schützt dann die ganze Anlage ab dem Hausanschluss. Die DIN 18015-1 plant für Wohngebäude vorausschauend: Die Verbindungsleitung vom Zählerplatz zum Stromkreisverteiler ist für eine Strombelastbarkeit von mindestens 63 Ampere auszulegen, und im Verteiler empfiehlt die Norm 20 Prozent Platzreserve für spätere Erweiterungen. Reserve ist dabei kein Luxus, sondern die Voraussetzung dafür, dass Wallbox, Speicher oder Wärmepumpe später ohne Schranktausch angeschlossen werden können.</p>
+
+<h2>Rechenbeispiel: die Anschlussleistung</h2>
+<p>Wie viel Leistung gibt ein SLS mit 35 Ampere her? Bei drei Außenleitern mit je 230 Volt gilt:</p>
+<div class="formel">P = 3 × 230 V × 35 A = 24.150 W = 24,15 kW</div>
+<p>Dagegen stehen die geplanten Verbraucher: Die Wallbox zieht 11 Kilowatt, ein Durchlauferhitzer 21 Kilowatt — zusammen 32 Kilowatt. Die Differenz zur Anschlussleistung beträgt 32 minus 24,15, also 7,85 Kilowatt. Entscheidend für die Bewertung ist die Gleichzeitigkeit: Laufen beide Verbraucher je zur selben Zeit, und ist ein Lastmanagement vorgesehen, das die Wallbox bei Bedarf herunterregelt? Genau diese Fragen gehören in eine saubere Planung — und in eure Abstimmung.</p>
+
+<h2>Zukunft im Schrank</h2>
+<p>PV-Anlage, Wallbox, intelligentes Messsystem und Steuerbox für steuerbare Verbraucher brauchen Platz und Kommunikation im Schrank: RfZ für Gateway und Steuertechnik, APZ für den Kommunikationsanschluss, Reserve im Verteiler für zusätzliche Schutzgeräte. Erzeugung, Speicher und Ladeeinrichtungen stehen ausdrücklich im Anwendungsbereich der VDE-AR-N 4100 — die Regel wurde für genau diese Energiewende-Technik geschrieben. Wer einen Schrank beurteilt, prüft deshalb jede Funktionsfläche einzeln: Ist sie vorhanden, ist sie groß genug, ist sie für den geplanten Ausbau vorbereitet?</p>
+
+<div class="tip"><b>Merksatz:</b> Ein Zählerplatz ist ein System aus Funktionsflächen — AAR, Zählerfeld mit RfZ, NAR mit SLS und APZ-Feld. Prüfe jede Fläche einzeln gegen die Norm und rechne die Anschlussleistung nach.</div>
+
+<h2>Die Abstimmung</h2>
+<p>Die Checkliste: ein einziges Zählerfeld bei geplanter PV-Anlage und Wallbox, kein APZ-Feld, kein Überspannungsschutz im Vorzählerbereich, SLS 35 Ampere mit 24,15 Kilowatt gegen 32 Kilowatt mögliche Last. Der Installateur sagt: „Das reicht völlig.“ Richtig oder falsch? Stimmt ab in den Kommentaren unter dem Video und begründet eure Stimme: Welche Norm entscheidet für euch? Die Auflösung gibt es in der nächsten Lektion.</p>
+
+<div class="faq">
+<h2>Häufige Fragen</h2>
+<h3>Was ist das APZ-Feld?</h3>
+<p>APZ heißt Abschlusspunkt Zählerplatz. Es ist die Funktionsfläche für die Kommunikationstechnik im Zählerschrank, mindestens 300 Millimeter hoch, mit eigener plombierbarer Abdeckung und Datenleitung zum Hausanschlusspunkt.</p>
+<h3>Was bedeutet RfZ?</h3>
+<p>RfZ ist der Raum für Zusatzanwendungen: 150 Millimeter im Zählerfeld, vorgesehen für Geräte des Netz- oder Messstellenbetreibers wie Smart-Meter-Gateway und Steuertechnik. Als Stromkreisverteiler darf er nicht genutzt werden.</p>
+<h3>Wie rechne ich die Anschlussleistung aus dem SLS?</h3>
+<p>Bei drei Außenleitern gilt P = 3 × 230 V × I. Mit 35 Ampere ergibt das 3 × 230 V × 35 A = 24.150 W, also 24,15 Kilowatt. Diese Zahl vergleicht man mit den geplanten Verbrauchern und ihrer Gleichzeitigkeit.</p>
+</div>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/1528964219140278" rel="noopener">tech prof électrique</a> · <a href="https://youtu.be/VFi0RbVf9uU" rel="noopener">tech prof</a></p>
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div>
+</article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
