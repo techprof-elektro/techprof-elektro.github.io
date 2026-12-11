@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unterverteilung planen – FI-Gruppen, Reihen und Reserve | Lektion 23</title>
+<meta name="description" content="Lektion 23: Die Unterverteilung planen — Zuleitung mind. 63 A (DIN 18015-1), 20 % Reserve, mind. 2 FI-Gruppen à 30 mA, B10/B16, Herd 3 × B16, mit Lastbeispiel (20,5 kW × 0,6 = 12,3 kW).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/unterverteilung-planen.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/unterverteilung-planen.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/unterverteilung-planen.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/unterverteilung-planen.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Die Unterverteilung planen – Lektion 23</h1>
+<p class="sub">Zuerst die Auflösung der Freitags-Challenge, dann die Unterverteilung in vier Schritten: Zuleitung, Reihen und Reserve, FI-Gruppen, Stromkreise.</p>
+<p>Normen dieser Lektion: DIN 18015-1, DIN VDE 0100-410, DIN VDE 0100-443, DIN VDE 0100-534 und DIN VDE 0100-510.</p>
+
+<h2>Auflösung der Challenge</h2>
+<p>Der Satz „Das reicht völlig“ war falsch. Ohne APZ-Feld entspricht der Zählerschrank nicht der DIN VDE-AR-N 4100, der Überspannungsschutz nach DIN VDE 0100-443 fehlt im Vorzählerbereich, und ein SLS mit 35 Ampere gibt nur 3 × 230 V × 35 A = 24,15 Kilowatt Anschlussleistung. Wallbox (11 Kilowatt) plus Durchlauferhitzer (21 Kilowatt) sind zusammen 32 Kilowatt — ohne Lastmanagement löst der SLS bei Gleichzeitigkeit aus. Danke an alle, die abgestimmt und ihre Stimme begründet haben. Heute geht es vom Zählerplatz einen Schritt weiter in die Wohnung: zur Unterverteilung, dem Stromkreisverteiler.</p>
+
+<h2>Schritt 1 und 2: Zuleitung, Reihen und Reserve</h2>
+<p>Die DIN 18015-1 verlangt für Wohngebäude: Die Verbindungsleitung vom Zählerplatz zum Stromkreisverteiler muss für eine Strombelastbarkeit von mindestens 63 Ampere ausgelegt sein. Welcher Querschnitt dafür nötig ist, hängt von Verlegeart, Leitungslänge und zulässigem Spannungsfall ab — in unserem Beispiel sind es 5 × 16 mm² mit geprüfter Belastbarkeit. Wer hier spart, baut sich eine Engstelle für Wallbox, Wärmepumpe oder Durchlauferhitzer ein. Zweiter Punkt ist der Platz: Drei Reihen mit je 12 Teilungseinheiten ergeben 36 TE. Die DIN 18015-1 empfiehlt, 20 Prozent Platzreserve frei zu lassen, damit spätere Erweiterungen ohne Verteilertausch möglich bleiben. Geplant wird also nie bis zur letzten Einheit voll.</p>
+
+<h2>Schritt 3: FI-Gruppen aufteilen</h2>
+<p>Steckdosenstromkreise erhalten einen FI-Schalter mit 30 Milliampere als zusätzlichen Schutz nach DIN VDE 0100-410. Die Planungsregel dieser Lektion lautet: mindestens zwei FI-Gruppen pro Wohnung. Licht und Wohnen kommen auf die erste Gruppe, Küche und die großen Geräte auf die zweite. Löst ein FI wegen eines defekten Geräts aus, bleibt die halbe Wohnung hell, der Kühlschrank läuft weiter, und die Fehlersuche wird deutlich leichter, weil nur eine Gruppe betroffen ist. Ein einziger FI für alles ist der klassische Planungsfehler: Ein Fehler, und die komplette Wohnung ist dunkel.</p>
+
+<h2>Schritt 4: Stromkreise und Leitungsschutzschalter</h2>
+<p>Lichtstromkreise werden mit B10 abgesichert, Steckdosenstromkreise mit B16. Waschmaschine, Trockner und Geschirrspüler bekommen je einen eigenen Stromkreis mit B16, damit sie sich nicht gegenseitig die Sicherung werfen. Der Herd mit 11 Kilowatt läuft dreipolig über 3 × B16, verteilt auf die Außenleiter L1, L2 und L3. Zählen wir die Belegung: 12 Teilungseinheiten für die LS-Schalter (2 × B10 Licht, 4 × B16 Steckdosen, Bad und Küche, 3 × B16 Geräte, 3 × B16 Herd), 8 TE für die zwei vierpoligen FI-Schalter und 4 TE für den Überspannungsschutz. Zusammen 24 von 36 TE — zwölf Einheiten bleiben frei, ein Drittel Reserve und damit mehr als die empfohlenen 20 Prozent.</p>
+
+<h2>Rechenbeispiel: Last und Gleichzeitigkeit</h2>
+<p>Die Anschlusswerte unserer Beispielwohnung: Herd 11 Kilowatt, Trockner 2,5 Kilowatt, Waschmaschine und Geschirrspüler je 2 Kilowatt, Licht und Steckdosen zusammen 3 Kilowatt. Die Summe beträgt 20,5 Kilowatt. Nicht alles läuft gleichzeitig, deshalb rechnen wir mit einer Gleichzeitigkeit von 0,6:</p>
+<div class="formel">P = 20,5 kW × 0,6 = 12,3 kW &nbsp;→&nbsp; I = 12.300 W / (3 × 230 V) = 17,8 A je Außenleiter</div>
+<p>Die Zuleitung mit 63 Ampere Belastbarkeit könnte 3 × 230 V × 63 A = 43,5 Kilowatt übertragen; begrenzt wird die Anlage in der Praxis durch SLS und Vorsicherung am Zählerplatz. Die Rechnung zeigt: Die geplante Wohnung liegt mit rund 17,8 Ampere je Außenleiter weit unter der Belastbarkeit der Verbindungsleitung — Reserve für die Zukunft ist vorhanden.</p>
+
+<h2>Überspannungsschutz und Beschriftung</h2>
+<p>Fehlt der Überspannungsschutz am Zählerplatz, gehört ein Ableiter Typ 2 in die Unterverteilung; Grundlage sind DIN VDE 0100-443 und für Auswahl und Errichtung DIN VDE 0100-534. Und zum Schluss die Kennzeichnung nach DIN VDE 0100-510: Jeder Stromkreis wird beschriftet, und an der Tür der Unterverteilung liegt das Stromkreisverzeichnis, das jeden LS-Schalter seinem Raum und seiner Funktion zuordnet. Ohne Verzeichnis wird jede spätere Fehlersuche zum Ratespiel.</p>
+
+<div class="tip"><b>Merksatz:</b> Unterverteilung planen heißt: Zuleitung mindestens 63 A belastbar (DIN 18015-1), 20 % Platzreserve, mindestens zwei FI-Gruppen à 30 mA — und jeder Stromkreis beschriftet mit Stromkreisverzeichnis.</div>
+
+<h2>Diskussionsfrage</h2>
+<p>Wie viele FI-Gruppen plant ihr in einer Wohnung — zwei, drei oder mehr? Schreibt es in die Kommentare unter dem Video und begründet eure Aufteilung: Welche Stromkreise legt ihr zusammen, und welche trennt ihr bewusst?</p>
+
+<div class="faq">
+<h2>Häufige Fragen</h2>
+<h3>Wie stark muss die Zuleitung zur Unterverteilung sein?</h3>
+<p>Nach DIN 18015-1 muss die Verbindungsleitung vom Zählerplatz zum Stromkreisverteiler für mindestens 63 A belastbar sein. Den Querschnitt wählt man nach Verlegeart, Länge und Spannungsfall; im Beispiel sind es 5 × 16 mm² mit geprüfter Belastbarkeit.</p>
+<h3>Warum mindestens zwei FI-Gruppen?</h3>
+<p>Damit ein Fehlerstrom nicht die ganze Wohnung dunkel macht: Licht und Wohnen auf die erste FI-Gruppe, Küche und Geräte auf die zweite. Der FI mit 30 mA ist zusätzlicher Schutz für Steckdosenstromkreise nach DIN VDE 0100-410.</p>
+<h3>Wie rechne ich die Last der Wohnung?</h3>
+<p>Anschlusswerte addieren (im Beispiel 20,5 kW), mit der Gleichzeitigkeit multiplizieren (0,6 ergibt 12,3 kW) und den Strom je Außenleiter rechnen: I = P / (3 × 230 V) = 12.300 W / 690 V = 17,8 A.</p>
+</div>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/1810847976810507" rel="noopener">tech prof électrique</a> · <a href="https://youtu.be/XJxW3IEtsVg" rel="noopener">tech prof</a></p>
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div>
+</article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
