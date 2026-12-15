@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fehlersuche wie ein Profi – 5-Schritte-Methode, Halbieren, Messbeispiele | Lektion 27</title>
+<meta name="description" content="Lektion 27: Fehlersuche wie ein Profi — 5-Schritte-Methode nach DIN VDE 0100-600, Halbieren 8 auf 3 Messungen, N unterbrochen (L-N 0 V, L-PE 230 V) und Isolationsfehler 5 kΩ = 46 mA, mit Rechenbeispielen.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/fehlersuche-wie-ein-profi.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/fehlersuche-wie-ein-profi.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/fehlersuche-wie-ein-profi.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/fehlersuche-wie-ein-profi.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a><a href="fehlersuche-wie-ein-profi.html">Lektion 27: Fehlersuche wie ein Profi</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Fehlersuche wie ein Profi – Lektion 27</h1>
+<p class="sub">Der FI fliegt, das Licht bleibt aus — und der Kunde schaut zu. Profis raten nicht: Sie gehen in fünf Schritten vor und lassen die Messwerte sprechen.</p>
+<p>Normen dieser Lektion: DIN VDE 0100-600, DIN VDE 0100-410, DIN VDE 0105-100 und DIN EN 61243-3.</p>
+
+<h2>Warum Profis nicht raten, sondern messen</h2>
+<p>Fehlersuche ist kein Glücksspiel. Wer wahllos Klemmen löst und Bauteile tauscht, verliert Zeit und Geld. Der Profi grenzt den Fehler Schritt für Schritt ein, bis nur eine Ursache übrig bleibt — gestützt auf Messwerte, nicht auf Bauchgefühl. Dafür gibt es die 5-Schritte-Methode: vom ersten Symptom bis zur geprüften Reparatur.</p>
+
+<h2>Die 5-Schritte-Methode</h2>
+<p><b>Schritt 1: Symptome beschreiben.</b> Was funktioniert nicht — und seit wann? Fällt der FI sofort oder erst nach Minuten? Ein Stromkreis oder die ganze Wohnung? Jede Antwort halbiert den Suchraum. <b>Schritt 2: Sichtprüfung.</b> Wie bei der Erstprüfung nach DIN VDE 0100-600: erst schauen, dann messen. Verfärbte Klemmen, Brandgeruch oder Feuchtigkeit verraten viele Fehler ohne Messgerät. <b>Schritt 3: Halbieren.</b> Der Stromkreis wird in der Mitte getrennt und jede Hälfte einzeln geprüft. <b>Schritt 4: Messen.</b> Spannungen und Widerstände mit den Sollwerten vergleichen — die Zahlen zeigen, wo der Fehler sitzt. <b>Schritt 5: Beheben und erneut prüfen.</b> Nach der Reparatur wird erneut geprüft wie bei einer Erstprüfung nach DIN VDE 0100-600; erst wenn alle Werte stimmen, wird eingeschaltet.</p>
+
+<h2>Halbieren: von 8 auf 3 Messungen</h2>
+<p>Das Halbieren ist der schnellste Trick der Fehlersuche. Acht Steckdosen einzeln zu prüfen braucht bis zu acht Messungen. Der Profi trennt den Kreis in der Mitte — nach der vierten Dose. Jede Messung halbiert den Verdacht: 8 → 4 → 2 → 1. So genügen drei Messungen statt acht. Dasselbe gilt für Leuchten, Abzweigdosen und Verteilungen: immer in der Mitte trennen, nie der Reihe nach durchprobieren.</p>
+
+<h2>Messbeispiel 1: Der unterbrochene Neutralleiter</h2>
+<p>Ein Zimmer ist dunkel, der LS-Schalter ist drin. Der Spannungsprüfer zeigt: L–N = 0 V, aber L–PE = 230 V und N–PE = 230 V. Phase und Schutzleiter sind da — der Neutralleiter fehlt. Warum zeigt N–PE trotzdem 230 V? Durch Rückspeisung: Die Verbraucher verbinden N über ihre Wicklungen mit L und ziehen den abgetrennten Neutralleiter auf Phasenpotential. Vorsicht: Dieser N steht unter Spannung! Darum vor jeder Arbeit die 5 Sicherheitsregeln nach DIN VDE 0105-100 anwenden — freischalten, sichern, Spannungsfreiheit feststellen, erden und kurzschließen, benachbarte Teile abdecken. Ursache hier: eine lose N-Klemme in der Abzweigdose. Neu abisoliert, fest angezogen, nachgemessen — L–N wieder 230 V.</p>
+
+<h2>Messbeispiel 2: Der Isolationsfehler</h2>
+<p>Der FI löst immer wieder aus, ohne dass ein Gerät läuft. Die Isolationsmessung nach DIN VDE 0100-600 fordert mindestens 1 MΩ bei 500 V Gleichspannung — gemessen werden nur 5 kΩ zwischen L und PE. Der Fehlerstrom beträgt I = U / R = 230 V / 5000 Ω = 46 mA. Das liegt über den 30 mA des FI: Er muss auslösen, in höchstens 0,3 s bei IΔn nach DIN VDE 0100-410. Der FI ist nicht defekt, er tut seine Arbeit. Mit dem Halbieren wird die fehlerhafte Leitung gefunden: ein angescheuertes Kabel an einer scharfen Kante. Leitung ersetzt, Isolation wieder über 1 MΩ — Problem gelöst.</p>
+
+<h2>Die drei häufigsten Ursachen</h2>
+<p>Fast jeder Fehler geht auf drei Ursachen zurück. <b>Erstens: die lose Klemme.</b> Ein schlechter Kontakt wirkt wie ein Widerstand: Bei 10 A und nur 0,5 Ω entstehen P = I² × R = 10² × 0,5 = 50 W Wärme an einer Klemme — genug, um Kunststoff zu schmelzen. <b>Zweitens: Feuchtigkeit.</b> Wasser in Dosen und Außenanlagen senkt den Isolationswiderstand und löst den FI aus, oft nur bei Regen. <b>Drittens: das defekte Gerät.</b> Waschmaschine oder Wasserkocher mit Isolationsschaden — der Fehler wandert mit dem Stecker. Wer diese drei Ursachen kennt, sucht zuerst dort, wo die Wahrscheinlichkeit am höchsten ist.</p>
+
+<h2>Werkzeuge und Protokoll</h2>
+<p>Zwei Werkzeuge gehören in jede Fehlersuche: der zweipolige Spannungsprüfer nach DIN EN 61243-3 — er misst echte Spannung statt kapazitiver Täuschung wie ein Phasenprüfer — und der Installationstester für Isolation, Schleifenimpedanz und FI-Auslösezeit. Dazu das Protokoll: Symptome, Messwerte, Ursache und Reparatur aufschreiben. Es beweist die Arbeit und hilft beim nächsten Einsatz am selben Objekt.</p>
+
+<h2>Merke: Zusammenfassung</h2>
+<p>Fehlersuche wie ein Profi heißt: Symptome beschreiben, Sichtprüfung, Halbieren, Messen, Beheben und erneut prüfen nach DIN VDE 0100-600. Halbieren macht aus 8 Messungen nur 3. L–N 0 V bei L–PE 230 V bedeutet: Neutralleiter unterbrochen — Rückspeisung beachten und die 5 Sicherheitsregeln einhalten. 5 kΩ Isolation bedeuten 46 mA Fehlerstrom: Der FI löst zu Recht aus. Und fast immer steckt eine lose Klemme, Feuchtigkeit oder ein defektes Gerät dahinter.</p>
+<p><b>Diskussionsfrage:</b> Welcher Fehler hat euch am längsten aufgehalten — lose Klemme, Feuchtigkeit oder defektes Gerät? Schreibt eure Geschichte in die Kommentare unter dem Video!</p>
+
+<div class="faq">
+<h3>Was bedeutet L–N 0 V, aber L–PE 230 V?</h3>
+<p>Die Phase und der Schutzleiter sind vorhanden, der Neutralleiter ist unterbrochen. Zeigt auch N–PE 230 V, liegt Rückspeisung über angeschlossene Verbraucher vor — der abgetrennte N steht unter Spannung. Vor der Reparatur die 5 Sicherheitsregeln nach DIN VDE 0105-100 anwenden.</p>
+<h3>Warum löst der FI bei 5 kΩ Isolationswiderstand aus?</h3>
+<p>Weil der Fehlerstrom I = 230 V / 5000 Ω = 46 mA beträgt — mehr als die 30 mA des FI. Er muss nach DIN VDE 0100-410 in höchstens 0,3 s abschalten. Gefordert sind mindestens 1 MΩ bei 500 V Gleichspannung nach DIN VDE 0100-600.</p>
+<h3>Wie funktioniert das Halbieren?</h3>
+<p>Der Stromkreis wird in der Mitte getrennt und jede Hälfte einzeln gemessen. Jede Messung halbiert den Verdacht: Bei acht Steckdosen führen drei Messungen zur fehlerhaften Dose statt acht. So wird der Fehler systematisch eingegrenzt statt geraten.</p>
+</div>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/3731806026982243" rel="noopener">tech prof électrique</a> · <a href="https://youtu.be/8fHLkqW5jQ4" rel="noopener">tech prof</a></p>
+
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div>
+</article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
