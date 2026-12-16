@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KNX-Grundlagen – Busspannung, Strombudget, Spannungsfall und Beispiele | Lektion 28</title>
+<meta name="description" content="Lektion 28: KNX-Grundlagen einfach erklärt — dezentrales System nach EN 50090, 30 V SELV, max. 64 Geräte, 1000 m Leitung, Strombudget 45 × 10 mA = 450 mA und Spannungsfall 22,0 V, mit Rechenbeispielen.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/knx-grundlagen.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/knx-grundlagen.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/knx-grundlagen.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/knx-grundlagen.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a><a href="fehlersuche-wie-ein-profi.html">Lektion 27: Fehlersuche wie ein Profi</a><a href="knx-grundlagen.html">Lektion 28: KNX-Grundlagen</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>KNX-Grundlagen – Lektion 28</h1>
+<p class="sub">Ein Taster steuert Licht, Jalousie und Heizung — ohne 230-V-Leitung zum Taster. Die Befehle laufen über eine grüne Busleitung, geschaltet wird im Verteiler.</p>
+<p>Normen dieser Lektion: EN 50090 und ISO/IEC 14543-3.</p>
+
+<h2>Warum ein Taster ohne 230 V funktioniert</h2>
+<p>Konventionell laufen die 230 V über den Schalter zur Leuchte. Bei KNX sind Befehl und Last getrennt: Der Taster ist nur ein Sensor und sendet einen Befehl als Telegramm über die Busleitung. Die 230-V-Last schaltet ein Aktor im Verteiler. Darum braucht der Taster keine Netzleitung — er hängt nur an der Busleitung mit 30 V. Ein Taster kann so Licht, Jalousie und Heizung steuern, und seine Funktion lässt sich per Software ändern.</p>
+
+<h2>Was ist KNX? Sensor, Telegramm, Aktor</h2>
+<p>KNX ist ein offener, herstellerunabhängiger Standard nach EN 50090 und ISO/IEC 14543-3 — Geräte verschiedener Marken arbeiten am selben Bus. Das System ist dezentral: keine Zentrale, die ausfallen kann. Ein Sensor, zum Beispiel ein Taster, sendet ein Telegramm über den Bus; ein Aktor empfängt es und schaltet die 230-V-Last. Der Bus arbeitet mit 9600 bit/s, ein Telegramm dauert etwa 20 ms. Programmiert wird mit der ETS. Drei Zahlen für jeden Azubi: 30 V, max. 64 Geräte pro Segment, max. 1000 m Leitung.</p>
+
+<h2>Die Linie: Netzteil, Drossel und grüne Leitung</h2>
+<p>Eine Linie beginnt am Bus-Netzteil mit Drossel: 29–30 V Gleichspannung, sichere Kleinspannung (SELV). Die Drossel hält die Telegramme auf dem Bus. Jedes Gerät braucht mindestens 21 V an seinen Klemmen; darunter arbeitet es nicht zuverlässig. Die Busleitung ist die grüne YCYM-Leitung 2×2×0,8 mm: Rot Plus, Schwarz Minus, Gelb und Weiß Reserve. Pro Segment höchstens 64 Geräte. Die Leitung hat 4 kV Prüfspannung und darf neben Netzleitungen liegen — aber niemals 230 V auf Busklemmen: SELV bleibt strikt getrennt.</p>
+
+<h2>Topologie und Adressen</h2>
+<p>Eine Linie trägt bis zu 64 Geräte, mit Verstärkern bis zu 256. Fünfzehn Linien bilden einen Bereich (Linienkoppler zur Hauptlinie); fünfzehn Bereiche hängen am Backbone. Baum, Bus oder Stern sind erlaubt — ein Ring ist verboten. Jedes Gerät hat eine physikalische Adresse aus Bereich, Linie und Gerät, zum Beispiel 1.1.5. Die Funktion steckt in der Gruppenadresse (Haupt-, Mittel-, Untergruppe): 1/1/5 heißt „Licht Wohnzimmer“. Gleiche Gruppenadresse: Sensor und Aktor sind verknüpft — programmiert in der ETS. Längengrenzen: 1000 m gesamt, 350 m Netzteil zum Gerät, 700 m Gerät zu Gerät.</p>
+
+<h2>Rechenbeispiel 1: Das Strombudget</h2>
+<p>Planwert: etwa 10 mA pro Gerät; der echte Wert steht im Datenblatt — Displays brauchen mehr. Beispiel: 45 Geräte × 10 mA = 450 mA. Ein 320-mA-Netzteil ist zu klein! Richtig ist 640 mA: Reserve 640 − 450 = 190 mA. Darum ist 640 mA die Standardgröße: 64 × 10 mA = 640 mA. Übliche Größen: 160, 320, 640 mA (auch 1280). Wer das Strombudget nicht rechnet, erlebt Geräte, die grundlos aussteigen.</p>
+
+<h2>Rechenbeispiel 2: Der Spannungsfall auf der Busleitung</h2>
+<p>Der Schleifenwiderstand beträgt etwa 73 Ω/km. Worst Case: 300 m, der ganze Strom fließt bis ans Ende. R = 73 Ω/km × 0,3 km = 21,9 Ω. Spannungsfall: ΔU = 0,32 A × 21,9 Ω = 7,0 V. Am letzten Gerät bleiben 29 − 7,0 = 22,0 V — gefordert sind 21 V: knapp bestanden! Verteilt ist der Fall kleiner. Wer die Grenzen 1000, 350 und 700 m einhält, bleibt sicher.</p>
+
+<h2>Praxis und Sicherheit</h2>
+<p>Typische Fehler: Netzteil zu klein, Polung vertauscht. Darum: erst Strombudget rechnen, dann Netzteil wählen; Rot auf Plus, Schwarz auf Minus; Baum, Bus oder Stern — niemals Ring. Geschaltet wird die 230-V-Last immer im Aktor, nie am Taster.</p>
+
+<h2>Merke: Zusammenfassung</h2>
+<p>KNX ist dezentral und offen (EN 50090, ISO/IEC 14543-3): Sensor sendet, Aktor schaltet, programmiert wird mit der ETS. Die Linie läuft mit 29–30 V SELV; jedes Gerät braucht mindestens 21 V. Grüne Leitung 2×2×0,8 mm, rot Plus, schwarz Minus; pro Segment max. 64 Geräte, 1000 m gesamt, 350 m Netzteil zum Gerät, 700 m Gerät zu Gerät. Strombudget: 45 × 10 mA = 450 mA — 640 mA Netzteil, 190 mA Reserve. Spannungsfall: 22,0 V, knapp über 21 V.</p>
+<p><b>Diskussionsfrage:</b> KNX oder konventionell — was würdet ihr im Neubau verbauen? Schreibt es in die Kommentare!</p>
+
+<div class="faq">
+<h3>Warum braucht ein KNX-Taster keine 230-V-Leitung?</h3>
+<p>Der Taster ist nur ein Sensor: Er sendet ein Telegramm über die Busleitung mit 30 V SELV. Die 230-V-Last schaltet ein Aktor im Verteiler. Darum steuert ein Taster Licht, Jalousie und Heizung zugleich.</p>
+<h3>Wie viele Geräte dürfen an eine KNX-Linie?</h3>
+<p>Pro Segment höchstens 64 Geräte, mit Verstärkern bis zu 256 je Linie. Längengrenzen: 1000 m gesamt, 350 m Netzteil zum Gerät, 700 m Gerät zu Gerät. Ein Ring ist verboten.</p>
+<h3>Welches Netzteil brauche ich für 45 Busgeräte?</h3>
+<p>45 × 10 mA = 450 mA. Ein 320-mA-Netzteil ist zu klein; richtig ist 640 mA mit 190 mA Reserve. Den echten Wert im Datenblatt prüfen — Displays brauchen mehr als 10 mA.</p>
+</div>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/1849170689694306" rel="noopener">tech prof électrique</a> · <a href="https://youtu.be/ZdokFeEkxWc" rel="noopener">tech prof</a></p>
+
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div>
+</article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
