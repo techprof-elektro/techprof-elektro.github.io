@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Die Stromstoßschaltung – ein Taster, viele Schalter | Lektion 11</title>
 <meta name="description" content="Lektion 11: Die Stromstoßschaltung – ein Stromstoßrelais (Eltako) schaltet eine Leuchte von beliebig vielen Stellen. Mit Rechenbeispiel (180 W, 0,78 A, Spannungsfall 0,56 V) und DIN VDE 0100-460 / 0100-520 / 0100-410.">
+<link rel="canonical" href="https://techprof-elektro.github.io/stromstossschaltung.html">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,7 +15,7 @@
 <nav>
 <a href="index.html">Start</a>
 <div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
-<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a><a href="gefahren-des-elektrischen-stroms.html">Lektion 6: Gefahren des elektrischen Stroms</a><a href="schutzklassen-und-ip-schutzarten.html">Lektion 7: Schutzklassen und IP-Schutzarten</a><a href="ausschaltung.html">Lektion 8: Die Ausschaltung</a><a href="wechselschaltung.html">Lektion 9: Die Wechselschaltung</a><a href="kreuzschaltung.html">Lektion 10: Die Kreuzschaltung</a><a href="stromstossschaltung.html">Lektion 11: Die Stromstoßschaltung</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="reihen-und-parallelschaltung.html">Lektion 3: Reihen- und Parallelschaltung</a><a href="elektrische-leistung-und-arbeit.html">Lektion 4: Elektrische Leistung und Arbeit</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a><a href="gefahren-des-elektrischen-stroms.html">Lektion 6: Gefahren des elektrischen Stroms</a><a href="schutzklassen-und-ip-schutzarten.html">Lektion 7: Schutzklassen und IP-Schutzarten</a><a href="ausschaltung.html">Lektion 8: Die Ausschaltung</a><a href="wechselschaltung.html">Lektion 9: Die Wechselschaltung</a><a href="kreuzschaltung.html">Lektion 10: Die Kreuzschaltung</a><a href="stromstossschaltung.html">Lektion 11: Die Stromstoßschaltung</a><a href="bewegungsmelder.html">Lektion 12: Der Bewegungsmelder</a><a href="schalterhoehen.html">Lektion 13: Schalterhöhen nach DIN 18015</a><a href="beleuchtungsstromkreise.html">Lektion 14: Beleuchtungsstromkreise planen</a><a href="leitungsarten.html">Lektion 15: Leitungsarten</a><a href="leiterquerschnitt.html">Lektion 16: Leiterquerschnitt nach VDE 0298</a><a href="spannungsfall.html">Lektion 17: Spannungsfall – die 3-%-Regel</a><a href="ls-schalter.html">Lektion 18: LS-Schalter B oder C</a><a href="fi-schalter.html">Lektion 19: FI-Schalter 30 mA</a><a href="erdung-und-potentialausgleich.html">Lektion 20: Erdung und Potentialausgleich</a><a href="ueberspannungsschutz.html">Lektion 21: Überspannungsschutz Typ 1-2-3</a><a href="zaehlerplatz-und-hauptverteilung.html">Lektion 22: Zählerplatz und Hauptverteilung</a><a href="unterverteilung-planen.html">Lektion 23: Die Unterverteilung planen</a><a href="stromkreise-nach-din-18015.html">Lektion 24: Stromkreise nach DIN 18015</a><a href="schutzbereiche-im-bad.html">Lektion 25: Schutzbereiche im Bad</a><a href="pruefung-din-vde-0100-600.html">Lektion 26: Prüfung nach DIN VDE 0100-600</a><a href="fehlersuche-wie-ein-profi.html">Lektion 27: Fehlersuche wie ein Profi</a><a href="knx-grundlagen.html">Lektion 28: KNX-Grundlagen</a><a href="wallbox-und-photovoltaik.html">Lektion 29: Wallbox und Photovoltaik</a></div></div>
 <a href="downloads.html">Downloads</a>
 <a href="ueber-mich.html">Über mich</a>
 <a href="kontakt.html">Kontakt</a>
@@ -24,32 +25,32 @@
 <main><article>
 <h1>Die Stromstoßschaltung – Lektion 11</h1>
 <p class="sub">Ein Taster, viele Schalter – ein Klick, Licht an! Ein Stromstoßrelais schaltet eine Leuchte von beliebig vielen Stellen – Treppenhaus, langer Flur, Garage – mit nur einem Relais im Verteiler.</p>
-<p>Video zur Lektion: <a href="https://youtu.be/BJTfMgnD0nk" rel="noopener">Die Stromstoßschaltung einfach erklärt – Eltako, Taster & Relais | Lektion 11</a> (30. November 2026, 19:00). Normen: DIN VDE 0100-460, DIN VDE 0100-520, DIN VDE 0100-410.</p>
+<p>Video zur Lektion: <a href="https://youtu.be/BJTfMgnD0nk" rel="noopener">Die Stromstoßschaltung einfach erklärt – Eltako, Taster &amp; Relais | Lektion 11</a> (30. November 2026, 19:00). Normen: DIN VDE 0100-460, DIN VDE 0100-520, DIN VDE 0100-410.</p>
 
 <h2>Das Herz: das Stromstoßrelais</h2>
-<p>Im Verteiler sitzt ein kleines Bauteil, das sich den Zustand merkt: das <b>Stromstoßrelais</b>, zum Beispiel der <b>Eltako S12-100</b>. Es kennt nur zwei Zustände – ein und aus. Jeder Impuls kippt den Zustand: Der erste Tastendruck schaltet das Licht ein, der zweite schaltet es wieder aus – und das von jedem Taster aus. Man muss nicht wissen, ob das Licht gerade an oder aus ist: Ein Klick genügt, der Zustand wechselt.</p>
-<p>Genau das macht die Stromstoßschaltung so praktisch: An jeder Schaltstelle sitzt nur ein einfacher Taster, kein Schalter mit zwei Stellungen. Das Relais im Verteiler übernimmt das Merken – und schaltet die Leuchte, egal von wo der Impuls kommt.</p>
+<p>Aus Lektion 9 und 10 kennt ihr die Wechselschaltung und die Kreuzschaltung: Zwei Wechselschalter außen, ein Kreuzschalter in der Mitte – und jede weitere Schaltstelle braucht einen weiteren Kreuzschalter dazwischen. Das funktioniert, aber die Verdrahtung wird mit jeder Stelle aufwendiger: Korrespondierende hin, Korrespondierende zurück, fünf Adern zwischen den Schaltern. Die Stromstoßschaltung löst das Problem anders: Sie ersetzt die ganze Wechselschalter-Logik durch <b>ein einziges Bauteil im Verteiler – das Stromstoßrelais</b>, zum Beispiel ein Eltako S12-100.</p>
+<p>Das Relais hat zwei Zustände: ein und aus. Jeder Impuls von einem Taster kippt den Zustand um. Erster Tastendruck: Licht an. Zweiter Tastendruck – von einem beliebigen Taster, an einer beliebigen Stelle: Licht aus. Es spielt keine Rolle, welcher Taster gedrückt wird. Das Relais „merkt“ sich den Zustand, bis der nächste Impuls kommt. Darum heißt es Stromstoßschaltung: Ein kurzer Stromstoß schaltet um.</p>
 
 <h2>So ist sie verdrahtet</h2>
-<p>Der Außenleiter <b>L</b> geht auf alle parallel geschalteten Taster. Von den Tastern führt die Steuerleitung zum Steuereingang <b>A1</b> des Relais, <b>A2</b> geht zum Neutralleiter <b>N</b>. Der Schaltkontakt des Relais schaltet <b>L</b> zur Lampe, und über <b>N</b> geht es zurück zur Quelle. Der Schutzleiter <b>PE</b> (grün-gelb) geht direkt zur Leuchte und wird nie geschaltet.</p>
-<p>Jeder Taster braucht nur <b>2 Adern</b> – die Steuerleitung hin und zurück. Darum reicht ein Kabel <b>NYM-J 5 × 1,5 mm²</b> für die ganze Schaltung. Und eine weitere Schaltstelle? Einfach einen weiteren Taster parallel zu den anderen anschließen – kein zusätzlicher Schalter, kein neues Kabelsystem, nur ein Taster mehr.</p>
+<p>Der Außenleiter <b>L</b> geht auf alle Taster – sie liegen parallel zueinander. Von den Tastern geht die Steuerleitung auf den Steuereingang <b>A1</b> des Relais, <b>A2</b> liegt am Neutralleiter <b>N</b>. Der Schaltkontakt des Relais schaltet den Außenleiter zur Lampe – und über den Neutralleiter zurück zur Quelle. Der Schutzleiter <b>PE</b> (grün-gelb) geht direkt zur Leuchte und wird nie geschaltet.</p>
+<p>Der entscheidende Vorteil: Jeder Taster braucht nur <b>zwei Adern</b> – die Dauerphase und die Steuerleitung zum Relais. Es gibt keine Korrespondierenden, keine Kreuzschalter, keine Logik an der Schaltstelle selbst. Ein Kabel <b>NYM-J 5 × 1,5 mm²</b> reicht für Taster plus Steckdose unter dem Taster. Und eine neue Schaltstelle nachrüsten heißt: einen Taster mehr parallel dazuklemmen – fertig. Vier, zehn, zwanzig Taster – kein Problem.</p>
 
 <h2>Rechnen wir: Drei Lampen mit je 60 W im Treppenhaus</h2>
 <p>Drei Lampen mit je 60 Watt – zusammen 180 Watt an 230 Volt. Der Strom ist Leistung durch Spannung:</p>
 <div class="formel">I = P / U = 180 W / 230 V = 0,78 A</div>
-<p>Bei 30 Metern Kabellänge sind es 60 Meter Ader im Hin- und Rückweg. Der Widerstand ist R = 0,0178 × 60 / 1,5 = 0,71 Ω. Der Spannungsfall beträgt damit ΔU = 0,71 × 0,78 = 0,56 V – das sind 0,24 %, weit unter der 3-Prozent-Regel. Auch bei der längeren Leitung im Treppenhaus ist der Spannungsfall also kein Thema – die Leitung ist völlig ausreichend.</p>
+<p>Ein Kabel NYM-J 5 × 1,5 mm² trägt bis zu 16 Ampere – also mehr als das Zwanzigfache des Betriebsstroms. Und der Spannungsfall über 30 Meter Leitung? Der Widerstand von 60 Metern Ader (Hin- und Rückweg) liegt bei etwa 0,71 Ohm, der Spannungsfall also bei etwa 0,56 Volt – rund 0,24 Prozent, weit unter der 3-Prozent-Regel. Bei einer Lichtschaltung ist der Spannungsfall praktisch nie ein Thema – die Leitung ist völlig ausreichend.</p>
 
 <h2>Was sagt die Norm dazu?</h2>
-<p><b>DIN VDE 0100-460:</b> Schaltgeräte müssen den Außenleiter unterbrechen – der Neutralleiter darf nicht einpolig geschaltet werden. Die Stromstoßschaltung erfüllt diese Regel: Geschaltet wird immer der Außenleiter, der Neutralleiter läuft ungeschaltet zur Lampe.</p>
-<p><b>DIN VDE 0100-520:</b> Die Adern sind nach Farben zuzuordnen – braun, schwarz und grau für die Außenleiter, blau für den Neutralleiter, grün-gelb ausschließlich für den Schutzleiter. Die Steuerleitung ist eine L-Ader und führt im Tastmoment die volle Phase.</p>
-<p><b>DIN VDE 0100-410 (Schutz gegen elektrischen Schlag):</b> Im ausgeschalteten Zustand darf an der Lampenfassung keine gefährliche Spannung anliegen. Bei der Stromstoßschaltung ist das erfüllt: Ist die Lampe aus, ist die Fassung über den geschalteten Außenleiter stromlos.</p>
+<p><b>DIN VDE 0100-460:</b> Schaltgeräte müssen den Außenleiter unterbrechen – der Neutralleiter darf nicht einpolig geschaltet werden. Die Stromstoßschaltung erfüllt diese Regel: Der Relaiskontakt schaltet immer den Außenleiter, der Neutralleiter läuft ungeschaltet zur Lampe.</p>
+<p><b>DIN VDE 0100-520:</b> Die Adern sind nach Farben zuzuordnen – braun, schwarz und grau für die Außenleiter, blau für den Neutralleiter, grün-gelb ausschließlich für den Schutzleiter. Die Steuerleitung vom Taster zum Relais ist eine Außenleiter-Ader und führt im Tastmoment die volle Phase.</p>
+<p><b>DIN VDE 0100-410 (Schutz gegen elektrischen Schlag):</b> Im ausgeschalteten Zustand darf an der Lampenfassung keine gefährliche Spannung anliegen. Bei der Stromstoßschaltung ist das erfüllt: Ist die Lampe aus, ist die Fassung über den geöffneten Relaiskontakt stromlos.</p>
 
 <h2>Nicht verwechseln: Taster und Schalter</h2>
 <ul>
-<li><b>Taster</b> – gibt nur einen kurzen Impuls und federt sofort zurück in seine Ausgangsstellung. Genau das braucht das Stromstoßrelais: einen kurzen Impuls, dann wieder Ruhe. Ein Schalter würde das Relais blockieren, weil er den Steuereingang dauerhaft ansteuern würde.</li>
-<li><b>Wechselschaltung</b> – die Lösung für zwei Schaltstellen: zwei Wechselschalter, zwei Korrespondierende, eine Leuchte.</li>
-<li><b>Kreuzschaltung</b> – braucht für jede weitere Schaltstelle einen eigenen Kreuzschalter zwischen den beiden Wechselschaltern.</li>
-<li><b>Stromstoßschaltung</b> – ein Relais im Verteiler und ein Taster je Schaltstelle. Die erste Wahl für Treppenhaus, Flur und Garage, sobald es drei oder mehr Schaltstellen sind.</li>
+<li><b>Taster</b> – schließt nur, solange er gedrückt wird, und federt dann zurück. In der Stromstoßschaltung ist der Taster das einzige Bedienelement. Ein Schalter würde das Relais dauerhaft ansteuern und die Schaltung blockieren.</li>
+<li><b>Wechselschaltung</b> – die Basis für zwei Schaltstellen: zwei Schalter, zwei Korrespondierende. Ab drei Stellen wird sie aufwendig – dann gewinnt die Stromstoßschaltung.</li>
+<li><b>Kreuzschaltung</b> – erweitert die Wechselschaltung um beliebig viele Stellen, braucht aber je Stelle einen Kreuzschalter und fünf Adern. Bei vielen Stellen ist der Taster mit Relais die praktischere Lösung.</li>
+<li><b>Stromstoßschaltung</b> – ein Relais im Verteiler, an jeder Stelle nur ein Taster mit zwei Adern. Die erste Wahl für Treppenhäuser, lange Flure und Garagen.</li>
 </ul>
 
 <div class="tip"><b>Merksatz:</b> Ein Impuls kippt den Zustand – jeder Taster kann ein- und ausschalten. Ab drei Schaltstellen ist die Stromstoßschaltung fast immer die praktischere Lösung. Geschaltet wird immer L, nie N allein.</div>
@@ -63,12 +64,12 @@ Auf YouTube bei <a href="https://youtu.be/BJTfMgnD0nk" rel="noopener">tech prof<
 
 <div class="faq">
 <h2>Häufige Fragen</h2>
-<h3>Wie viele Taster kann man anschließen?</h3>
-<p>Beliebig viele: Alle Taster werden parallel geschaltet, jeder weitere Taster ist einfach ein Taster mehr in der Parallelschaltung. Jeder Taster kann das Licht ein- und ausschalten.</p>
+<h3>Wie viele Taster kann man an ein Stromstoßrelais anschließen?</h3>
+<p>Beliebig viele: Alle Taster liegen parallel, jeder Impuls schaltet um. In der Praxis sind es meist zwei bis zehn Taster – Treppenhaus, Flur, Garage. Die einzige Grenze ist die Steuerleitungslänge und der zulässige Steuerstrom des Relais.</p>
 <h3>Kann man einen Taster auch als Schalter verwenden?</h3>
-<p>Nein: Ein Taster federt nach dem Drücken sofort zurück und gibt nur einen kurzen Impuls. Ein Schalter bleibt in seiner Stellung und würde den Steuereingang A1 dauerhaft ansteuern – das Relais könnte dann nicht mehr richtig schalten.</p>
-<h3>Was passiert bei Stromausfall?</h3>
-<p>Das hängt vom Relaistyp ab: Manche Stromstoßrelais behalten ihren Zustand, andere fallen in eine definierte Stellung zurück. Maßgeblich ist das Datenblatt des verwendeten Relais – dort steht, wie es sich nach einem Stromausfall verhält.</p>
+<p>Nein: Ein Taster federt zurück und gibt nur einen kurzen Impuls – genau das braucht das Relais. Ein Schalter würde den Steuereingang dauerhaft ansteuern, das Relais bliebe angezogen und jeder weitere Tastendruck wäre wirkungslos. Taster und Schalter sehen ähnlich aus, sind aber elektrisch verschiedene Bauteile.</p>
+<h3>Was passiert bei Stromausfall – bleibt das Licht an oder aus?</h3>
+<p>Das hängt vom Relais ab: Mechanische Stromstoßrelais behalten ihren letzten Zustand, elektronische fallen meist in den Aus-Zustand zurück. Wer das Verhalten nach einem Stromausfall genau wissen will, liest das Datenblatt des verbauten Relais.</p>
 </div>
 <div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div></article></main>
 <footer><div class="fwrap">
@@ -86,7 +87,7 @@ Auf YouTube bei <a href="https://youtu.be/BJTfMgnD0nk" rel="noopener">tech prof<
 <a href="ausschaltung.html">Lektion 8: Ausschaltung</a><br>
 <a href="wechselschaltung.html">Lektion 9: Wechselschaltung</a><br>
 <a href="kreuzschaltung.html">Lektion 10: Kreuzschaltung</a><br>
-<a href="stromstossschaltung.html">Lektion 11: Die Stromstoßschaltung</a></div>
+<a href="stromstossschaltung.html">Lektion 11: Stromstoßschaltung</a></div>
 <div class="col"><h4>Lektionen &amp; Downloads</h4>
 <a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
 <a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
