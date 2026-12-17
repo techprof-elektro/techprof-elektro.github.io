@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wallbox und Photovoltaik – Querschnitt, FI-Schutz und Anmeldung | Lektion 29</title>
+<meta name="description" content="Lektion 29, Freitags-Challenge: Wallbox 11 kW über 35 m 1,5 mm², FI Typ A ohne 6-mA-Erkennung, PV 8 kWp. Mit Rechenbeispielen: 15,9 A Dauerlast, Spannungsfall 11,5 V, DIN VDE 0100-722, § 19 NAV, § 14a EnWG.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/wallbox-und-photovoltaik.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/wallbox-und-photovoltaik.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/wallbox-und-photovoltaik.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/wallbox-und-photovoltaik.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a><a href="fehlersuche-wie-ein-profi.html">Lektion 27: Fehlersuche wie ein Profi</a><a href="knx-grundlagen.html">Lektion 28: KNX-Grundlagen</a><a href="wallbox-und-photovoltaik.html">Lektion 29: Wallbox und Photovoltaik</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Wallbox und Photovoltaik – Lektion 29</h1>
+<p class="sub">Freitags-Challenge: 11 kW über 35 m Leitung mit 1,5 mm², FI Typ A ohne 6-mA-DC-Erkennung, dazu PV 8 kWp — ein Fall aus der Praxis im Vergleich mit den Normen.</p>
+<p>Normen dieser Lektion: DIN VDE 0100-722, DIN VDE 0100-520, DIN VDE 0100-712, DIN VDE 0298-4, § 19 NAV und § 14a EnWG.</p>
+
+<h2>Der Fall aus der Praxis</h2>
+<p>Einfamilienhaus, neue Wallbox mit 11 kW (3×16 A) in der Garage. Zuleitung: 35 m NYM-J 5×1,5 mm² im Rohr. Davor ein FI Typ A 40 A / 30 mA; die Wallbox hat keine eigene 6-mA-DC-Erkennung. Leitungsschutz: LS C16. Dazu PV 8 kWp auf dem Dach, Wechselrichter im Keller. Keine Anmeldung beim Netzbetreiber, keine §-14a-Steuerung. Der Besitzer sagt: „Läuft seit drei Monaten problemlos." Wir stellen den Fall Punkt für Punkt den Normen gegenüber.</p>
+
+<h2>Prüfung 1: Der Strom — 15,9 A Dauerlast</h2>
+<p>I = 11 000 W ÷ (√3 × 400 V) ≈ 15,9 A. Die Wallbox zieht rund 16 A — als Dauerlast, stundenlang, jede Nacht. Die DIN VDE 0100-722 nennt einen eigenen Stromkreis je Ladepunkt. Die DIN VDE 0298-4 regelt die Strombelastbarkeit nach Verlegeart: Rohr, Wand und Temperatur bestimmen, welcher Querschnitt welchen Strom dauerhaft tragen kann.</p>
+
+<h2>Prüfung 2: Der Spannungsfall auf 35 m</h2>
+<p>Widerstand bei 1,5 mm²: R = 0,0178 × 35 ÷ 1,5 ≈ 0,42 Ω. Spannungsfall: ΔU = √3 × 16 A × 0,42 Ω ≈ 11,5 V — 2,9 % von 400 V. Mit 2,5 mm²: 6,9 V (1,7 %); mit 4 mm²: 4,3 V (1,1 %). Die Verlustwärme bei 1,5 mm²: 3 × I² × R ≈ 320 W, stundenlang. Die DIN VDE 0100-520 nennt 3 % und 5 % als Richtwerte. Hersteller-Praxis für 11 kW: mindestens 5×2,5 mm², ab etwa 20 m 4 bis 6 mm².</p>
+
+<h2>Prüfung 3: Der FI-Schutz nach DIN VDE 0100-722</h2>
+<p>Die DIN VDE 0100-722 verlangt je Ladepunkt einen eigenen FI ≤ 30 mA und Schutz gegen glatte Gleichfehlerströme. Zwei Wege: FI Typ B — oder Typ A/F mit DC-Erkennung ab 6 mA (RDC-DD, IEC 62955). Hintergrund: Glatter Gleichstrom kann Typ A vormagnetisieren und blind machen. Im Fall: FI Typ A 40 A / 30 mA, Wallbox ohne 6-mA-Erkennung.</p>
+
+<h2>Prüfung 4: Meldung und Steuerung</h2>
+<p>§ 19 NAV: Jede Ladeeinrichtung wird vor der Inbetriebnahme beim Netzbetreiber gemeldet. Über 12 kVA kommt eine Zustimmung dazu; 11 kW bedeutet: Meldung. § 14a EnWG: Neue Wallboxen über 4,2 kW sind seit dem 1. Januar 2024 steuerbar. Der Netzbetreiber darf die Leistung bis auf 4,2 kW drosseln — dafür gibt es ein reduziertes Netzentgelt. Im Fall: keine Meldung, keine Steuerung.</p>
+
+<h2>Prüfung 5: PV 8 kWp und Überschussladen</h2>
+<p>Acht Kilowattpeak bringen als Faustwert rund 8000 kWh im Jahr — etwa 1000 kWh je Kilowattpeak, standortabhängig. Überschussladen braucht mindestens 6 A: einphasig 1,4 kW, dreiphasig 4,2 kW — darum die Phasenumschaltung. Für die PV gilt die DIN VDE 0100-712, dazu Anmeldung beim Netzbetreiber und Marktstammdatenregister.</p>
+
+<h2>Merke: Zusammenfassung</h2>
+<p>11 kW bedeuten 15,9 A Dauerlast. Auf 35 m: 1,5 mm² → 11,5 V (2,9 %) und rund 320 W Wärme; 2,5 mm² → 6,9 V; 4 mm² → 4,3 V. DIN VDE 0100-722: eigener Stromkreis, eigener FI ≤ 30 mA, DC-Schutz (Typ B oder A/F + 6 mA). § 19 NAV: melden; § 14a EnWG: über 4,2 kW steuerbar. PV 8 kWp ≈ 8000 kWh/Jahr (Richtwert).</p>
+<p><b>Diskussionsfrage:</b> Richtig oder falsch? Stimmt ab in den Kommentaren — Begründung mit Norm dazu! Die Auflösung mit Norm-Referenz gibt es in Lektion 30.</p>
+
+<div class="faq">
+<h3>Welchen Strom zieht eine 11-kW-Wallbox?</h3>
+<p>I = 11 000 W ÷ (√3 × 400 V) ≈ 15,9 A, also 3×16 A als Dauerlast über Stunden. Darum nennt die DIN VDE 0100-722 einen eigenen Stromkreis je Ladepunkt.</p>
+<h3>Wie groß ist der Spannungsfall auf 35 m bei 1,5 mm²?</h3>
+<p>R = 0,0178 × 35 ÷ 1,5 ≈ 0,42 Ω; ΔU = √3 × 16 A × 0,42 Ω ≈ 11,5 V, also 2,9 % von 400 V. Bei 2,5 mm² sind es 6,9 V, bei 4 mm² 4,3 V.</p>
+<h3>Welcher FI gehört an eine Wallbox?</h3>
+<p>Die DIN VDE 0100-722 nennt je Ladepunkt einen eigenen FI ≤ 30 mA plus Schutz gegen glatte Gleichfehlerströme: FI Typ B — oder Typ A/F mit DC-Erkennung ab 6 mA (RDC-DD nach IEC 62955).</p>
+</div>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/2605387486597426" rel="noopener">tech prof électrique</a> · <a href="https://youtu.be/GarLCg3PnYE" rel="noopener">tech prof</a></p>
+
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div>
+</article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
