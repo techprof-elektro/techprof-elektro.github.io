@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reihen- und Parallelschaltung einfach erklärt | Lektion 3</title>
+<meta name="description" content="Lektion 3: Reihen- und Parallelschaltung mit Formeln und zwei durchgerechneten Beispielen – warum in Reihe die Spannung und parallel der Strom sich teilt.">
+<link rel="canonical" href="https://techprof-elektro.github.io/reihen-und-parallelschaltung.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/reihen-und-parallelschaltung.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/reihen-und-parallelschaltung.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/reihen-und-parallelschaltung.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/reihen-und-parallelschaltung.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="reihen-und-parallelschaltung.html">Lektion 3: Reihen- und Parallelschaltung</a><a href="elektrische-leistung-und-arbeit.html">Lektion 4: Elektrische Leistung und Arbeit</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a><a href="gefahren-des-elektrischen-stroms.html">Lektion 6: Gefahren des elektrischen Stroms</a><a href="schutzklassen-und-ip-schutzarten.html">Lektion 7: Schutzklassen und IP-Schutzarten</a><a href="ausschaltung.html">Lektion 8: Die Ausschaltung</a><a href="wechselschaltung.html">Lektion 9: Die Wechselschaltung</a><a href="kreuzschaltung.html">Lektion 10: Die Kreuzschaltung</a><a href="stromstossschaltung.html">Lektion 11: Die Stromstoßschaltung</a><a href="bewegungsmelder.html">Lektion 12: Der Bewegungsmelder</a><a href="schalterhoehen.html">Lektion 13: Schalterhöhen nach DIN 18015</a><a href="beleuchtungsstromkreise.html">Lektion 14: Beleuchtungsstromkreise planen</a><a href="leitungsarten.html">Lektion 15: Leitungsarten</a><a href="leiterquerschnitt.html">Lektion 16: Leiterquerschnitt nach VDE 0298</a><a href="spannungsfall.html">Lektion 17: Spannungsfall – die 3-%-Regel</a><a href="ls-schalter.html">Lektion 18: LS-Schalter B oder C</a><a href="fi-schalter.html">Lektion 19: FI-Schalter 30 mA</a><a href="erdung-und-potentialausgleich.html">Lektion 20: Erdung und Potentialausgleich</a><a href="ueberspannungsschutz.html">Lektion 21: Überspannungsschutz Typ 1-2-3</a><a href="zaehlerplatz-und-hauptverteilung.html">Lektion 22: Zählerplatz und Hauptverteilung</a><a href="unterverteilung-planen.html">Lektion 23: Die Unterverteilung planen</a><a href="stromkreise-nach-din-18015.html">Lektion 24: Stromkreise nach DIN 18015</a><a href="schutzbereiche-im-bad.html">Lektion 25: Schutzbereiche im Bad</a><a href="pruefung-din-vde-0100-600.html">Lektion 26: Prüfung nach DIN VDE 0100-600</a><a href="fehlersuche-wie-ein-profi.html">Lektion 27: Fehlersuche wie ein Profi</a><a href="knx-grundlagen.html">Lektion 28: KNX-Grundlagen</a><a href="wallbox-und-photovoltaik.html">Lektion 29: Wallbox und Photovoltaik</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Reihen- und Parallelschaltung – Lektion 3</h1>
+<p class="sub">Hintereinander oder nebeneinander? Diese eine Frage entscheidet, ob alle Lampen ausgehen, wenn eine kaputt ist – und wie sich Strom und Spannung aufteilen. Mit zwei durchgerechneten Beispielen.</p>
+<p>Zum Nachrechnen: <a href="ohmsches-gesetz.html">Ohmsches-Gesetz-Rechner</a>. Grundlage ist <a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a>.</p>
+
+<h2>Die Reihenschaltung – einer nach dem anderen</h2>
+<p>Bei der Reihenschaltung fließt derselbe Strom durch alle Verbraucher nacheinander. Die Widerstände addieren sich:</p>
+<p><b>R<sub>ges</sub> = R<sub>1</sub> + R<sub>2</sub> + …</b></p>
+<p>Die Spannung teilt sich auf die Verbraucher auf – der größere Widerstand bekommt den größeren Anteil. Das klassische Beispiel ist die alte Lichterkette: Ist eine Lampe defekt, ist der Stromkreis unterbrochen und <b>alle</b> Lampen bleiben dunkel.</p>
+
+<h2>Rechenbeispiel Reihenschaltung</h2>
+<p>Zwei Widerstände, R<sub>1</sub> = 100 Ω und R<sub>2</sub> = 200 Ω, liegen in Reihe an 230 V.</p>
+<ul>
+<li>Gesamtwiderstand: R<sub>ges</sub> = 100 Ω + 200 Ω = <b>300 Ω</b></li>
+<li>Strom: I = U / R<sub>ges</sub> = 230 V / 300 Ω = <b>0,77 A</b> (durch beide gleich)</li>
+<li>Spannung an R<sub>1</sub>: U<sub>1</sub> = 0,77 A · 100 Ω = <b>76,7 V</b></li>
+<li>Spannung an R<sub>2</sub>: U<sub>2</sub> = 0,77 A · 200 Ω = <b>153,3 V</b></li>
+</ul>
+<p>Kontrolle: 76,7 V + 153,3 V = 230 V. Stimmt. Merksatz: In Reihe teilt sich die <b>Spannung</b>, der Strom ist überall gleich.</p>
+
+<h2>Die Parallelschaltung – jeder bekommt die volle Spannung</h2>
+<p>Bei der Parallelschaltung liegt jeder Verbraucher direkt an der vollen Netzspannung. Die Ströme addieren sich, der Gesamtwiderstand wird <b>kleiner</b> als der kleinste Einzelwiderstand:</p>
+<p><b>1 / R<sub>ges</sub> = 1 / R<sub>1</sub> + 1 / R<sub>2</sub> + …</b></p>
+<p>So ist jede Steckdose und jede Lampe in deiner Wohnung angeschlossen: Fällt ein Gerät aus, laufen alle anderen weiter. Darum gibt es in der Hausinstallation praktisch nur die Parallelschaltung.</p>
+
+<h2>Rechenbeispiel Parallelschaltung</h2>
+<p>Eine 60-W-Lampe und eine 100-W-Lampe hängen parallel an 230 V.</p>
+<ul>
+<li>Strom Lampe 1: I<sub>1</sub> = 60 W / 230 V = <b>0,26 A</b></li>
+<li>Strom Lampe 2: I<sub>2</sub> = 100 W / 230 V = <b>0,43 A</b></li>
+<li>Gesamtstrom: I<sub>ges</sub> = 0,26 A + 0,43 A = <b>0,70 A</b></li>
+<li>Gesamtwiderstand: R<sub>ges</sub> = 230 V / 0,70 A = <b>330 Ω</b> – kleiner als jeder Einzelwiderstand (882 Ω und 529 Ω)</li>
+</ul>
+<p>Merksatz: Parallel teilt sich der <b>Strom</b>, die Spannung ist überall gleich. Genau deshalb muss der Leitungsschutzschalter den Gesamtstrom aller parallelen Verbraucher tragen – wie du Stromkreise richtig aufteilst, steht in <a href="stromkreise-nach-din-18015.html">Lektion 24: Stromkreise nach DIN 18015</a>.</p>
+
+<h2>Der Spannungsteiler in der Praxis</h2>
+<p>Die Reihenschaltung begegnet dir auch dort, wo du sie nicht vermutest: Jeder Übergangswiderstand an einer losen Klemme liegt in Reihe zum Verbraucher und „stiehlt" einen Teil der Spannung – als Wärme an der Klemmstelle. Darum werden lose Klemmen heiß und sind eine Brandgefahr. Wie du solche Fehler systematisch findest, zeigt <a href="fehlersuche-wie-ein-profi.html">Lektion 27: Fehlersuche wie ein Profi</a>.</p>
+
+<div class="faq">
+<h2>Häufige Fragen</h2>
+<h3>Warum ist der Gesamtwiderstand parallel kleiner als der kleinste Einzelwiderstand?</h3>
+<p>Weil jeder parallele Zweig einen zusätzlichen Weg für den Strom öffnet. Mehr Wege heißt bei gleicher Spannung mehr Gesamtstrom – und mehr Strom bei gleicher Spannung heißt kleinerer Gesamtwiderstand (R = U / I).</p>
+<h3>Wo kommt die Reihenschaltung in der Installation vor?</h3>
+<p>Fast nie für Verbraucher – aber bei Messgeräten: Das Amperemeter wird in Reihe geschaltet, weil der Strom durch es hindurchfließen muss. Das Voltmeter dagegen liegt parallel, weil es die Spannung zwischen zwei Punkten misst.</p>
+<h3>Was passiert, wenn ich eine Lampe aus der Parallelschaltung herausdrehe?</h3>
+<p>Nichts für die anderen: Sie behalten die vollen 230 V und leuchten unverändert weiter. Nur der Gesamtstrom des Stromkreises sinkt um den Anteil der entfernten Lampe.</p>
+</div>
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div></article></main>
+
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="reihen-und-parallelschaltung.html">Lektion 3: Reihen- und Parallelschaltung</a><br>
+<a href="elektrische-leistung-und-arbeit.html">Lektion 4: Leistung und Arbeit</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+<div class="col"><h4>Hinweis</h4>
+<span style="font-size:14px">Alle Rechner dienen der Orientierung und ersetzen keine Planung durch eine Elektrofachkraft nach DIN VDE.</span></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
