@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monatsprojekt Einfamilienhaus – Elektroinstallation komplett planen | Lektion 30</title>
+<meta name="description" content="Lektion 30, Monatsprojekt: Einfamilienhaus komplett planen – Anschlussleistung mit Gleichzeitigkeit (24 kW × 0,55 ≈ 13 kW), 12 Stromkreise nach DIN 18015-2, 2 FI-Gruppen 30 mA, Spannungsfall 5,0 V = 2,2 %, Prüfung nach DIN VDE 0100-600. Mit Auflösung der Freitags-Challenge.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="langbar"><span class="lg-globe">🌐</span><a class="lg lg-on" href="#" onclick="return false">DE</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=ar&u=https://techprof-elektro.github.io/monatsprojekt-einfamilienhaus.html">AR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=fr&u=https://techprof-elektro.github.io/monatsprojekt-einfamilienhaus.html">FR</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=en&u=https://techprof-elektro.github.io/monatsprojekt-einfamilienhaus.html">EN</a><a class="lg" target="_blank" rel="noopener" href="https://translate.google.com/translate?sl=de&tl=tr&u=https://techprof-elektro.github.io/monatsprojekt-einfamilienhaus.html">TR</a></div></div>
+<header><div class="hwrap">
+<a class="logo" href="index.html">⚡ tech prof <span>électrique</span></a>
+<nav>
+<a href="index.html">Start</a>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Rechner ▾</button><div class="dd-menu"><a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><a href="leistung.html">Leistung &amp; Strom</a><a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><a href="stromkosten.html">Stromkosten</a></div></div>
+<div class="dd"><button type="button" class="dd-btn" onclick="this.parentElement.classList.toggle('open')">Lektionen ▾</button><div class="dd-menu"><a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><a href="spannung-strom-widerstand.html">Lektion 2: Spannung, Strom, Widerstand</a><a href="fuenf-sicherheitsregeln.html">Lektion 5: Die 5 Sicherheitsregeln</a><a href="fehlersuche-wie-ein-profi.html">Lektion 27: Fehlersuche wie ein Profi</a><a href="knx-grundlagen.html">Lektion 28: KNX-Grundlagen</a><a href="wallbox-und-photovoltaik.html">Lektion 29: Wallbox und Photovoltaik</a><a href="monatsprojekt-einfamilienhaus.html">Lektion 30: Monatsprojekt Einfamilienhaus</a></div></div>
+<a href="downloads.html">Downloads</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="kontakt.html">Kontakt</a>
+
+</nav></div></header>
+
+<main><article>
+<h1>Monatsprojekt Einfamilienhaus – Lektion 30</h1>
+<p class="sub">Die Abschlusslektion: Wir lösen die Freitags-Challenge auf und planen ein ganzes Einfamilienhaus in fünf Schritten — vom Hausanschluss bis zum Prüfprotokoll.</p>
+<p>Normen dieser Lektion: DIN 18015-2, DIN VDE 0100-410, DIN VDE 0100-600, dazu die Auflösungs-Normen DIN VDE 0100-722, DIN VDE 0100-712, § 19 NAV und § 14a EnWG.</p>
+
+<h2>Auflösung der Freitags-Challenge: FALSCH</h2>
+<p>Die Antwort zu Lektion 29: <b>Falsch — drei Verstöße, ein Grenzfall.</b> (1) FI: DIN VDE 0100-722 fordert je Ladepunkt FI ≤ 30 mA plus DC-Schutz — Typ B oder A/F mit 6-mA-Erkennung (RDC-DD, IEC 62955); Typ A ohne Erkennung kann durch glatten Gleichstrom blind werden. (2) Meldung/Steuerung: § 19 NAV (Meldung vor Inbetriebnahme) und § 14a EnWG (Steuerbarkeit über 4,2 kW seit 2024) fehlten. (3) Querschnitt: 1,5 mm² auf 35 m ergibt 11,5 V (2,9 %) und rund 320 W Wärme — DIN VDE 0100-520 knapp eingehalten, aber 0298-4 und Hersteller-Praxis (mind. 5×2,5 mm²) sprechen dagegen: in der Praxis austauschen. PV: DIN VDE 0100-712 plus Marktstammdatenregister. „Läuft seit drei Monaten" ist kein Normnachweis.</p>
+
+<h2>Schritt 1: Anschlussleistung und Gleichzeitigkeit</h2>
+<p>Wir rechnen die großen Verbraucher einzeln. Herd: I = 7400 W ÷ (√3 × 400 V) ≈ 10,7 A je Außenleiter. Wallbox: I = 11 000 W ÷ (√3 × 400 V) ≈ 15,9 A. Mit Waschmaschine, Trockner, Durchlauferhitzer und Licht kommen wir im Beispielhaus auf 24 kW installierte Leistung. Aber nie läuft alles gleichzeitig: Mit dem Gleichzeitigkeitsfaktor 0,5 bis 0,6 bleiben 24 kW × 0,55 ≈ 13 kW. Der Hausanschluss 3×35 A liefert 3 × 230 V × 35 A = 24,15 kW — das reicht. Wer Reserve für Wärmepumpe und zweites Auto will, wählt 3×50 A = 34,5 kW. Der Faktor ist ein Planungs-Faustwert; maßgeblich bleiben TAB und Herstellerangaben.</p>
+
+<h2>Schritt 2: Stromkreise nach DIN 18015-2</h2>
+<p>Die DIN 18015-2 gibt die Grundregel: Jeder Verbraucher ab 2 kW bekommt einen eigenen Stromkreis. Unser Beispielhaus erhält zwölf Leitungsschutzschalter: Herd (3-polig), Küche Steckdosen, Bad, Waschmaschine, Trockner, Spülmaschine, Wallbox (3-polig), Licht Erdgeschoss, Licht Obergeschoss, Steckdosen Wohnen, Steckdosen Schlafen und Keller. Fällt ein Kreis aus, bleibt der Rest versorgt. Die Küche zeigt warum: Toaster, Wasserkocher und Kaffeemaschine ziehen schnell 4000 W ≈ 17,4 A — mehr als ein B16 trägt.</p>
+
+<h2>Schritt 3: Unterverteilung mit zwei FI-Gruppen</h2>
+<p>Die zwölf Kreise verteilen wir auf zwei FI-Gruppen mit 30 mA nach DIN VDE 0100-410: Gruppe 1 für Küche, Bad, Waschmaschine, Trockner, Spülmaschine und Herd; Gruppe 2 für Wohnen, Schlafen, Licht und Keller. Löst ein FI aus, bleibt die andere Hälfte des Hauses hell — wichtig für Kühlschrank, Heizung und Sicherheit. Als Planungsorientierung gilt die 6er-Regel: höchstens sechs Leitungsschutzschalter hinter einem vierpoligen FI. Eine Empfehlung, kein Normzitat. Herd und Wallbox erhalten Schutzgeräte nach Herstellerangabe.</p>
+
+<h2>Schritt 4: Querschnitt und Spannungsfall</h2>
+<p>Am längsten Stromkreis prüfen wir die Leitung: 22 m, 2,5 mm², 16 A einphasig. Der Spannungsfall: ΔU = 2 × L × I × 0,0178 ÷ A = 2 × 22 × 16 × 0,0178 ÷ 2,5 ≈ 5,0 V. Das sind 5,0 V ÷ 230 V ≈ 2,2 % — unter der 3-%-Grenze, bestanden. Dazu die Abschaltbedingung: Für einen B16 ist der Auslösestrom Ia = 5 × 16 A = 80 A. Die maximale Schleifenimpedanz: Zs max = 230 V ÷ 80 A ≈ 2,88 Ω. Liegt der gemessene Wert darunter, schaltet der LS im Fehlerfall sicher ab. Erst rechnen, dann messen — die Leitung muss beides schaffen.</p>
+
+<h2>Schritt 5: Prüfung nach DIN VDE 0100-600</h2>
+<p>Die Erstprüfung läuft immer in dieser Reihenfolge: Sichtprüfung, Erproben, Messen. Sichtprüfung: Kennzeichnung der Kreise, Querschnitte, Schutzgeräte, keine Schäden, keine losen Klemmen. Erproben: FI-Testtaste, Drehfeld, Schalter- und Steckdosenfunktionen. Messen: Schutzleiterdurchgang, Isolationswiderstand mindestens 1 MΩ bei 500 V Gleichspannung, Schleifenimpedanz, FI-Auslösung mit Auslösestrom und Auslösezeit. Erst nach Messung und Prüfprotokoll wird eingeschaltet — das Protokoll ist der Nachweis, dass die Planung in der Wirklichkeit angekommen ist.</p>
+
+<h2>Merke: Zusammenfassung</h2>
+<p>Der Fahrplan in fünf Schritten: (1) Anschlussleistung mit Gleichzeitigkeit rechnen — 24 kW × 0,55 ≈ 13 kW, 3×35 A = 24,15 kW reicht. (2) Stromkreise nach DIN 18015-2 aufteilen — eigener Kreis ab 2 kW, Beispiel 12 LS. (3) Unterverteilung mit zwei FI-Gruppen 30 mA nach DIN VDE 0100-410. (4) Querschnitt und Spannungsfall prüfen — 22 m, 2,5 mm², 16 A: 5,0 V = 2,2 %; Zs max für B16 ≈ 2,88 Ω. (5) Prüfen nach DIN VDE 0100-600: Sichtprüfung, Erproben, Messen, Riso ≥ 1 MΩ bei 500 V. Und die Auflösung: Die Wallbox-Installation aus Lektion 29 war falsch — FI, Meldung und Querschnitt mussten korrigiert werden.</p>
+<p><b>Diskussionsfrage:</b> Welchen Stromkreis plant ihr zuerst — Küche oder Bad? Schreibt es in die Kommentare, mit Begründung! Dreißig von dreißig Lektionen sind geschafft — danke fürs Mitmachen.</p>
+
+<div class="faq">
+<h3>Reicht ein Hausanschluss 3×35 A für Herd und Wallbox?</h3>
+<p>Im Beispiel ja: Installiert sind 24 kW, mit Gleichzeitigkeit 0,55 bleiben rund 13 kW. 3×35 A liefern 24,15 kW. Für Wärmepumpe und zweites Auto geben 3×50 A (34,5 kW) Reserve.</p>
+<h3>Ab welcher Leistung braucht ein Verbraucher einen eigenen Stromkreis?</h3>
+<p>Nach DIN 18015-2 bekommt jeder Verbraucher ab 2 kW einen eigenen Stromkreis — zum Beispiel Waschmaschine, Trockner und Spülmaschine.</p>
+<h3>Welcher Isolationswiderstand muss bei der Prüfung erreicht werden?</h3>
+<p>Nach DIN VDE 0100-600 gilt für Stromkreise bis 500 V: Riso ≥ 1 MΩ, gemessen mit 500 V Gleichspannung — dazu Schleifenimpedanz und FI-Auslösung mit Strom und Zeit.</p>
+</div>
+
+<p>🎬 Diese Lektion als Video ansehen: <a href="https://www.facebook.com/1730915238592814" rel="noopener">tech prof électrique</a> · <a href="https://youtu.be/RaFoq2Jcl84" rel="noopener">tech prof</a></p>
+
+<div class="warn"><b>Wichtiger Hinweis:</b> Diese Seite dient der Ausbildung und ersetzt keine Unterweisung. Arbeiten an elektrischen Anlagen dürfen nur von Elektrofachkräften ausgeführt werden. Maßgeblich sind immer die aktuellen DIN-VDE-Normen, die Angaben der Hersteller und die örtlichen TAB des Netzbetreibers.</div>
+</article></main>
+<footer><div class="fwrap">
+<div class="col"><h4>Rechner</h4>
+<a href="ohmsches-gesetz.html">Ohmsches Gesetz</a><br>
+<a href="leistung.html">Leistung &amp; Strom</a><br>
+<a href="spannungsfall-querschnitt.html">Spannungsfall &amp; Querschnitt</a><br>
+<a href="stromkosten.html">Stromkosten</a></div>
+<div class="col"><h4>Lektionen</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a></div>
+<div class="col"><h4>Lektionen &amp; Downloads</h4>
+<a href="einfacher-stromkreis.html">Lektion 1: Der Stromkreis</a><br>
+<a href="spannung-strom-widerstand.html">Lektion 2: U, I, R</a><br>
+<a href="fuenf-sicherheitsregeln.html">Lektion 5: Sicherheitsregeln</a><br>
+<a href="downloads.html">Downloads (PDF)</a></div>
+<div class="col"><h4>Projekt</h4>
+<a href="ueber-mich.html">Über mich</a><br>
+<a href="kontakt.html">Kontakt</a><br>
+<a href="https://www.facebook.com/profile.php?id=61558968189552" rel="noopener">Facebook-Seite</a><br>
+<a href="https://www.youtube.com/@tech-prof-electric" rel="noopener">YouTube-Kanal</a><br>
+<a href="https://www.tiktok.com/@tech_prof_elekterik" rel="noopener">TikTok-Kanal</a></div>
+<div class="col"><h4>Rechtliches</h4>
+<a href="impressum.html">Impressum</a><br>
+<a href="datenschutz.html">Datenschutz</a></div>
+</div></footer>
+<script src="rechner.js"></script>
+</body></html>
